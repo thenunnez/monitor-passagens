@@ -1466,12 +1466,8 @@
  },
  "cotacoes": {
   "AEP-CNF-2027-04-06": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1780.0,
-   "quando": "2026-12-04T18:48:04.346294+00:00",
-   "saida": "11:45"
+   "preco": null,
+   "quando": "2026-12-15T07:14:54.448446+00:00"
   },
   "AEP-CNF-2027-04-07": {
    "cia": "LATAM",
@@ -1498,12 +1494,8 @@
    "saida": "11:45"
   },
   "AEP-CNF-2027-04-10": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1947.0,
-   "quando": "2026-12-03T12:09:35.009043+00:00",
-   "saida": "09:45"
+   "preco": null,
+   "quando": "2026-12-15T07:12:03.520683+00:00"
   },
   "AEP-CNF-2027-04-11": {
    "cia": "LATAM",
@@ -1762,12 +1754,8 @@
    "quando": "2026-12-13T01:48:09.181306+00:00"
   },
   "AEP-CNF-2027-05-16": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1780.0,
-   "quando": "2026-12-04T18:42:06.673883+00:00",
-   "saida": "21:45"
+   "preco": null,
+   "quando": "2026-12-15T07:13:22.063026+00:00"
   },
   "AEP-CNF-2027-05-17": {
    "preco": null,
@@ -1833,8 +1821,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1780.0,
-   "quando": "2026-12-04T18:48:55.090125+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:15:00.575076+00:00",
    "saida": "11:45"
   },
   "AEP-CNF-2027-05-28": {
@@ -1885,9 +1873,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1977.0,
-   "quando": "2026-12-04T18:46:24.076866+00:00",
-   "saida": "17:55"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:14:28.948838+00:00",
+   "saida": "09:45"
   },
   "AEP-CNF-2027-06-06": {
    "cia": "LATAM",
@@ -1997,9 +1985,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1984.0,
-   "quando": "2026-12-05T18:29:51.857384+00:00",
-   "saida": "04:20"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:19:18.471418+00:00",
+   "saida": "13:15"
   },
   "AEP-CNF-2027-06-21": {
    "cia": "Gol",
@@ -2029,8 +2017,8 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1984.0,
-   "quando": "2026-12-05T18:30:34.114089+00:00",
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:19:48.830327+00:00",
    "saida": "13:10"
   },
   "AEP-CNF-2027-06-25": {
@@ -2057,9 +2045,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2055.0,
-   "quando": "2026-12-05T18:39:26.482349+00:00",
-   "saida": "18:10"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:35:25.470359+00:00",
+   "saida": "23:00"
   },
   "AEP-CNF-2027-06-29": {
    "preco": null,
@@ -2093,9 +2081,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1984.0,
-   "quando": "2026-12-05T18:34:07.731064+00:00",
-   "saida": "17:55"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:23:06.421398+00:00",
+   "saida": "09:45"
   },
   "AEP-CNF-2027-07-04": {
    "preco": null,
@@ -2105,8 +2093,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:34:28.739796+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:25:19.386057+00:00",
    "saida": "21:45"
   },
   "AEP-CNF-2027-07-06": {
@@ -2134,44 +2122,44 @@
    "saida": "21:45"
   },
   "AEP-CNF-2027-07-09": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:39:42.891635+00:00",
-   "saida": "21:45"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:35:40.337411+00:00",
+   "saida": "23:00"
   },
   "AEP-CNF-2027-07-10": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:35:32.663263+00:00",
-   "saida": "21:45"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:26:10.655685+00:00",
+   "saida": "09:45"
   },
   "AEP-CNF-2027-07-11": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:35:48.762945+00:00",
-   "saida": "21:45"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:26:24.947169+00:00",
+   "saida": "23:00"
   },
   "AEP-CNF-2027-07-12": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:36:03.678335+00:00",
-   "saida": "21:45"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:26:36.617340+00:00",
+   "saida": "13:40"
   },
   "AEP-CNF-2027-07-13": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:36:18.227924+00:00",
-   "saida": "10:35"
+   "preco": 2010.0,
+   "quando": "2026-12-15T07:26:48.372640+00:00",
+   "saida": "13:40"
   },
   "AEP-CNF-2027-07-14": {
    "cia": "LATAM",
@@ -2182,20 +2170,28 @@
    "saida": "10:35"
   },
   "AEP-CNF-2027-07-15": {
-   "preco": null,
-   "quando": "2026-12-05T18:36:45.237064+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 2082.0,
+   "quando": "2026-12-15T07:27:15.808184+00:00",
+   "saida": "23:00"
   },
   "AEP-CNF-2027-07-16": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2099.0,
-   "quando": "2026-12-05T18:36:56.816098+00:00",
+   "preco": 2126.0,
+   "quando": "2026-12-15T07:27:26.899569+00:00",
    "saida": "10:00"
   },
   "AEP-CNF-2027-07-17": {
-   "preco": null,
-   "quando": "2026-12-05T18:37:08.383570+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 2344.0,
+   "quando": "2026-12-15T07:27:36.466444+00:00",
+   "saida": "21:45"
   },
   "AEP-CNF-2027-07-18": {
    "cia": "LATAM",
@@ -2217,8 +2213,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:37:54.188425+00:00",
+   "preco": 2524.0,
+   "quando": "2026-12-15T07:28:12.289277+00:00",
    "saida": "10:35"
   },
   "AEP-CNF-2027-07-21": {
@@ -2233,8 +2229,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:38:22.282319+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:30:36.164255+00:00",
    "saida": "21:45"
   },
   "AEP-CNF-2027-07-23": {
@@ -2814,12 +2810,8 @@
    "saida": "11:45"
   },
   "BPS-CNF-2027-01-10": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1134.0,
-   "quando": "2026-12-13T01:30:27.416815+00:00",
-   "saida": "09:55"
+   "preco": null,
+   "quando": "2026-12-15T07:08:43.515998+00:00"
   },
   "BPS-CNF-2027-01-11": {
    "preco": null,
@@ -2829,13 +2821,17 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1017.0,
-   "quando": "2026-12-12T02:48:34.802787+00:00",
-   "saida": "04:45"
+   "preco": 969.0,
+   "quando": "2026-12-15T07:03:38.675798+00:00",
+   "saida": "19:15"
   },
   "BPS-CNF-2027-01-18": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:39.733937+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 736.0,
+   "quando": "2026-12-15T07:10:33.205885+00:00",
+   "saida": "14:35"
   },
   "BPS-CNF-2027-01-24": {
    "cia": "LATAM",
@@ -2858,12 +2854,8 @@
    "saida": "07:20"
   },
   "BPS-CNF-2027-02-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 736.0,
-   "quando": "2026-12-10T00:53:22.029675+00:00",
-   "saida": "04:50"
+   "preco": null,
+   "quando": "2026-12-15T07:03:18.723468+00:00"
   },
   "BPS-CNF-2027-02-09": {
    "preco": null,
@@ -3194,7 +3186,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 736.0,
-   "quando": "2026-12-05T18:46:17.083026+00:00",
+   "quando": "2026-12-15T07:12:32.627672+00:00",
    "saida": "14:40"
   },
   "BPS-CNF-2027-07-12": {
@@ -3254,12 +3246,12 @@
    "saida": "04:45"
   },
   "BPS-CNF-2027-08-09": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 547.0,
-   "quando": "2026-12-06T18:22:50.260460+00:00",
-   "saida": "17:05"
+   "quando": "2026-12-15T07:16:16.610446+00:00",
+   "saida": "14:40"
   },
   "BPS-CNF-2027-08-15": {
    "preco": null,
@@ -3278,19 +3270,23 @@
    "quando": "2026-12-07T23:15:10.232615+00:00"
   },
   "BPS-CNF-2027-08-29": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:51.321803+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 547.0,
+   "quando": "2026-12-15T07:18:19.373862+00:00",
+   "saida": "06:50"
   },
   "BPS-CNF-2027-08-30": {
    "preco": null,
-   "quando": "2026-12-06T18:41:13.090018+00:00"
+   "quando": "2026-12-15T07:18:37.549273+00:00"
   },
   "BPS-CNF-2027-09-07": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1082.0,
-   "quando": "2026-12-07T23:17:39.020881+00:00",
+   "preco": 1134.0,
+   "quando": "2026-12-15T07:52:43.294037+00:00",
    "saida": "12:25"
   },
   "BPS-CNF-2027-09-08": {
@@ -4066,12 +4062,8 @@
    "saida": "12:30"
   },
   "CGB-CNF-2027-04-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:00:16.079923+00:00",
-   "saida": "05:05"
+   "preco": null,
+   "quando": "2026-12-15T07:40:05.665055+00:00"
   },
   "CGB-CNF-2027-04-02": {
    "preco": null,
@@ -4097,20 +4089,20 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T02:54:45.807942+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:38:18.308021+00:00",
    "saida": "02:45"
   },
   "CGB-CNF-2027-04-06": {
    "preco": null,
-   "quando": "2026-12-12T03:02:21.645358+00:00"
+   "quando": "2026-12-15T07:45:35.260953+00:00"
   },
   "CGB-CNF-2027-04-07": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:02:24.405870+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:45:37.708372+00:00",
    "saida": "02:45"
   },
   "CGB-CNF-2027-04-08": {
@@ -4125,8 +4117,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:02:27.756065+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:45:40.248634+00:00",
    "saida": "05:05"
   },
   "CGB-CNF-2027-04-10": {
@@ -4138,8 +4130,12 @@
    "saida": "17:20"
   },
   "CGB-CNF-2027-04-11": {
-   "preco": null,
-   "quando": "2026-12-12T02:54:47.118539+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 584.0,
+   "quando": "2026-12-15T07:38:20.834144+00:00",
+   "saida": "11:20"
   },
   "CGB-CNF-2027-04-12": {
    "preco": null,
@@ -4156,33 +4152,41 @@
   "CGB-CNF-2027-04-14": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 2,
+   "paradas": 3,
    "preco": 536.0,
-   "quando": "2026-12-12T02:56:22.265494+00:00",
+   "quando": "2026-12-15T07:38:46.985139+00:00",
    "saida": "12:30"
   },
   "CGB-CNF-2027-04-15": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:00:25.645840+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:40:15.759843+00:00",
    "saida": "05:05"
   },
   "CGB-CNF-2027-04-16": {
-   "preco": null,
-   "quando": "2026-12-12T02:56:27.852472+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 584.0,
+   "quando": "2026-12-15T07:38:51.771937+00:00",
+   "saida": "05:05"
   },
   "CGB-CNF-2027-04-17": {
-   "preco": null,
-   "quando": "2026-12-12T02:56:31.131634+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 584.0,
+   "quando": "2026-12-15T07:38:56.115009+00:00",
+   "saida": "05:05"
   },
   "CGB-CNF-2027-04-18": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T02:56:35.989164+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:39:00.345197+00:00",
    "saida": "02:45"
   },
   "CGB-CNF-2027-04-19": {
@@ -4240,9 +4244,9 @@
   "CGB-CNF-2027-04-26": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 536.0,
-   "quando": "2026-12-12T02:57:44.589232+00:00",
+   "quando": "2026-12-15T07:39:48.408266+00:00",
    "saida": "17:20"
   },
   "CGB-CNF-2027-04-27": {
@@ -4278,19 +4282,15 @@
    "saida": "17:20"
   },
   "CGB-CNF-2027-05-02": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-11T03:02:38.246314+00:00",
-   "saida": "02:45"
+   "preco": null,
+   "quando": "2026-12-15T07:11:35.195169+00:00"
   },
   "CGB-CNF-2027-05-03": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:00:02.943524+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:39:55.553292+00:00",
    "saida": "02:45"
   },
   "CGB-CNF-2027-05-04": {
@@ -4298,15 +4298,15 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 536.0,
-   "quando": "2026-12-12T02:55:52.589010+00:00",
+   "quando": "2026-12-15T07:38:23.780800+00:00",
    "saida": "17:20"
   },
   "CGB-CNF-2027-05-05": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:00:10.089019+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:40:01.517478+00:00",
    "saida": "02:45"
   },
   "CGB-CNF-2027-05-06": {
@@ -4319,7 +4319,7 @@
   },
   "CGB-CNF-2027-05-07": {
    "preco": null,
-   "quando": "2026-12-12T03:02:31.890702+00:00"
+   "quando": "2026-12-15T07:45:45.469593+00:00"
   },
   "CGB-CNF-2027-05-08": {
    "cia": "Gol",
@@ -4382,28 +4382,24 @@
    "saida": "05:05"
   },
   "CGB-CNF-2027-05-17": {
+   "preco": null,
+   "quando": "2026-12-15T07:40:38.138122+00:00"
+  },
+  "CGB-CNF-2027-05-18": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:01:02.307154+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:40:40.548361+00:00",
    "saida": "05:05"
-  },
-  "CGB-CNF-2027-05-18": {
-   "preco": null,
-   "quando": "2026-12-12T03:01:04.193480+00:00"
   },
   "CGB-CNF-2027-05-19": {
    "preco": null,
-   "quando": "2026-12-12T03:01:06.882614+00:00"
+   "quando": "2026-12-15T07:40:43.059239+00:00"
   },
   "CGB-CNF-2027-05-20": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:01:10.496834+00:00",
-   "saida": "05:05"
+   "preco": null,
+   "quando": "2026-12-15T07:40:45.171407+00:00"
   },
   "CGB-CNF-2027-05-21": {
    "preco": null,
@@ -4418,19 +4414,15 @@
    "saida": "02:45"
   },
   "CGB-CNF-2027-05-23": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:01:21.687287+00:00",
-   "saida": "05:05"
+   "preco": null,
+   "quando": "2026-12-15T07:40:52.342155+00:00"
   },
   "CGB-CNF-2027-05-24": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:01:27.745945+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:40:57.125252+00:00",
    "saida": "05:05"
   },
   "CGB-CNF-2027-05-25": {
@@ -4542,12 +4534,12 @@
    "saida": "05:05"
   },
   "CGB-CNF-2027-06-10": {
-   "cia": "Gol",
+   "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 536.0,
-   "quando": "2026-12-12T03:02:17.174856+00:00",
-   "saida": "12:30"
+   "preco": 584.0,
+   "quando": "2026-12-15T07:45:30.269371+00:00",
+   "saida": "02:45"
   },
   "CGB-CNF-2027-06-11": {
    "cia": "LATAM",
@@ -4561,25 +4553,21 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:02:47.625519+00:00",
-   "saida": "02:45"
+   "preco": 584.0,
+   "quando": "2026-12-15T07:45:58.051761+00:00",
+   "saida": "05:05"
   },
   "CGB-CNF-2027-06-13": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T03:02:51.051631+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:46:02.919121+00:00",
    "saida": "05:05"
   },
   "CGB-CNF-2027-06-14": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 536.0,
-   "quando": "2026-12-08T21:53:31.936171+00:00",
-   "saida": "17:20"
+   "preco": null,
+   "quando": "2026-12-15T07:03:29.772464+00:00"
   },
   "CGB-CNF-2027-06-15": {
    "cia": "LATAM",
@@ -4590,12 +4578,8 @@
    "saida": "04:50"
   },
   "CGB-CNF-2027-06-16": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 536.0,
-   "quando": "2026-12-12T03:03:03.288345+00:00",
-   "saida": "12:30"
+   "preco": null,
+   "quando": "2026-12-15T07:46:09.332937+00:00"
   },
   "CGB-CNF-2027-06-17": {
    "preco": null,
@@ -4710,12 +4694,8 @@
    "saida": "04:50"
   },
   "CGB-CNF-2027-07-07": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 788.0,
-   "quando": "2026-12-12T02:56:09.279438+00:00",
-   "saida": "04:50"
+   "preco": null,
+   "quando": "2026-12-15T07:38:39.040976+00:00"
   },
   "CGB-CNF-2027-07-08": {
    "preco": null,
@@ -4738,12 +4718,8 @@
    "quando": "2026-12-14T01:20:08.046402+00:00"
   },
   "CGB-CNF-2027-07-12": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 788.0,
-   "quando": "2026-12-10T00:26:13.111540+00:00",
-   "saida": "02:00"
+   "preco": null,
+   "quando": "2026-12-15T07:08:24.421326+00:00"
   },
   "CGB-CNF-2027-07-13": {
    "preco": null,
@@ -4762,7 +4738,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 788.0,
-   "quando": "2026-12-12T02:57:12.679124+00:00",
+   "quando": "2026-12-15T07:39:23.727570+00:00",
    "saida": "04:50"
   },
   "CGB-CNF-2027-07-16": {
@@ -4778,12 +4754,8 @@
    "quando": "2026-12-14T01:22:19.564532+00:00"
   },
   "CGB-CNF-2027-07-18": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 788.0,
-   "quando": "2026-12-12T02:53:58.043772+00:00",
-   "saida": "04:10"
+   "preco": null,
+   "quando": "2026-12-15T07:35:45.898496+00:00"
   },
   "CGB-CNF-2027-07-19": {
    "preco": null,
@@ -4838,7 +4810,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 537.0,
-   "quando": "2026-12-12T02:54:20.244657+00:00",
+   "quando": "2026-12-15T07:38:04.124739+00:00",
    "saida": "02:00"
   },
   "CGB-CNF-2027-07-29": {
@@ -4858,19 +4830,15 @@
    "saida": "02:00"
   },
   "CGB-CNF-2027-07-31": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 788.0,
-   "quando": "2026-12-12T02:54:14.619243+00:00",
-   "saida": "04:15"
+   "preco": null,
+   "quando": "2026-12-15T07:37:57.816679+00:00"
   },
   "CGB-CNF-2027-08-01": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 3,
    "preco": 537.0,
-   "quando": "2026-12-12T02:55:57.055575+00:00",
+   "quando": "2026-12-15T07:38:30.295013+00:00",
    "saida": "04:45"
   },
   "CGB-CNF-2027-08-02": {
@@ -4890,12 +4858,8 @@
    "saida": "02:00"
   },
   "CGB-CNF-2027-08-04": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T02:56:56.300337+00:00",
-   "saida": "02:45"
+   "preco": null,
+   "quando": "2026-12-15T07:39:15.865889+00:00"
   },
   "CGB-CNF-2027-08-05": {
    "preco": null,
@@ -4989,17 +4953,13 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-12T02:57:05.385055+00:00",
+   "preco": 584.0,
+   "quando": "2026-12-15T07:39:19.776403+00:00",
    "saida": "02:45"
   },
   "CGB-CNF-2027-08-21": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-11T03:06:32.586913+00:00",
-   "saida": "02:45"
+   "preco": null,
+   "quando": "2026-12-15T07:11:52.871916+00:00"
   },
   "CGB-CNF-2027-08-22": {
    "cia": "LATAM",
@@ -5050,12 +5010,8 @@
    "saida": "02:00"
   },
   "CGB-CNF-2027-08-29": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 938.0,
-   "quando": "2026-12-12T02:56:14.319891+00:00",
-   "saida": "02:00"
+   "preco": null,
+   "quando": "2026-12-15T07:38:40.659271+00:00"
   },
   "CGB-CNF-2027-08-30": {
    "preco": null,
@@ -5282,8 +5238,12 @@
    "saida": "02:00"
   },
   "CGB-CNF-2027-10-02": {
-   "preco": null,
-   "quando": "2026-12-05T18:38:29.830826+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 938.0,
+   "quando": "2026-12-15T07:30:41.444486+00:00",
+   "saida": "02:00"
   },
   "CGB-CNF-2027-10-03": {
    "preco": null,
@@ -5437,9 +5397,21 @@
    "preco": null,
    "quando": "2026-12-14T01:17:54.170065+00:00"
   },
-  "CGH-CNF-2027-01-10": {
+  "CGB-CNF-2027-11-09": {
    "preco": null,
-   "quando": "2026-12-13T01:39:30.695878+00:00"
+   "quando": "2026-12-15T06:59:08.033858+00:00"
+  },
+  "CGB-CNF-2027-11-10": {
+   "preco": null,
+   "quando": "2026-12-15T06:59:09.643678+00:00"
+  },
+  "CGH-CNF-2027-01-10": {
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 612.0,
+   "quando": "2026-12-15T07:11:12.917702+00:00",
+   "saida": "06:20"
   },
   "CGH-CNF-2027-01-11": {
    "cia": "Gol",
@@ -5458,12 +5430,12 @@
    "saida": "06:05"
   },
   "CGH-CNF-2027-01-18": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 348.0,
-   "quando": "2026-12-12T02:48:37.600321+00:00",
-   "saida": "12:25"
+   "preco": 380.0,
+   "quando": "2026-12-15T07:03:41.239012+00:00",
+   "saida": "08:25"
   },
   "CGH-CNF-2027-01-24": {
    "cia": "Gol",
@@ -5482,12 +5454,20 @@
    "saida": "06:15"
   },
   "CGH-CNF-2027-01-31": {
-   "preco": null,
-   "quando": "2026-12-07T23:40:31.436395+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 380.0,
+   "quando": "2026-12-15T07:02:16.864247+00:00",
+   "saida": "09:00"
   },
   "CGH-CNF-2027-02-01": {
-   "preco": null,
-   "quando": "2026-12-07T23:40:55.696927+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 380.0,
+   "quando": "2026-12-15T07:02:40.616669+00:00",
+   "saida": "06:15"
   },
   "CGH-CNF-2027-02-09": {
    "preco": null,
@@ -5875,31 +5855,31 @@
   },
   "CGH-CNF-2027-08-22": {
    "preco": null,
-   "quando": "2026-12-06T18:38:45.443076+00:00"
+   "quando": "2026-12-15T07:17:22.572064+00:00"
   },
   "CGH-CNF-2027-08-23": {
+   "preco": null,
+   "quando": "2026-12-15T07:17:27.364616+00:00"
+  },
+  "CGH-CNF-2027-08-29": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
    "preco": 240.0,
-   "quando": "2026-12-06T18:39:16.165487+00:00",
-   "saida": "12:40"
-  },
-  "CGH-CNF-2027-08-29": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:34.988457+00:00"
+   "quando": "2026-12-15T07:18:03.948289+00:00",
+   "saida": "06:20"
   },
   "CGH-CNF-2027-08-30": {
    "preco": null,
-   "quando": "2026-12-06T18:40:53.477807+00:00"
+   "quando": "2026-12-15T07:18:21.016996+00:00"
   },
   "CGH-CNF-2027-09-07": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
    "preco": 818.0,
-   "quando": "2026-12-07T23:17:20.169574+00:00",
-   "saida": "12:40"
+   "quando": "2026-12-15T07:50:28.057870+00:00",
+   "saida": "10:40"
   },
   "CGH-CNF-2027-09-08": {
    "cia": "Gol",
@@ -6038,12 +6018,8 @@
    "quando": "2026-12-11T02:54:55.550423+00:00"
   },
   "CGR-CNF-2027-01-10": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 573.0,
-   "quando": "2026-12-13T01:33:27.399089+00:00",
-   "saida": "03:10"
+   "preco": null,
+   "quando": "2026-12-15T07:09:34.147064+00:00"
   },
   "CGR-CNF-2027-01-11": {
    "preco": null,
@@ -6054,8 +6030,12 @@
    "quando": "2026-12-13T01:36:22.618734+00:00"
   },
   "CGR-CNF-2027-01-18": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:41.406500+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 3,
+   "preco": 679.0,
+   "quando": "2026-12-15T07:10:35.983690+00:00",
+   "saida": "05:10"
   },
   "CGR-CNF-2027-01-24": {
    "preco": null,
@@ -6066,12 +6046,20 @@
    "quando": "2026-12-14T01:27:15.510607+00:00"
   },
   "CGR-CNF-2027-01-31": {
-   "preco": null,
-   "quando": "2026-12-07T23:40:50.180121+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 679.0,
+   "quando": "2026-12-15T07:02:35.668977+00:00",
+   "saida": "14:30"
   },
   "CGR-CNF-2027-02-01": {
-   "preco": null,
-   "quando": "2026-12-07T23:41:17.163728+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 677.0,
+   "quando": "2026-12-15T07:02:58.841382+00:00",
+   "saida": "19:00"
   },
   "CGR-CNF-2027-02-09": {
    "preco": null,
@@ -6392,10 +6380,10 @@
   "CGR-CNF-2027-07-11": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 691.0,
-   "quando": "2026-12-05T18:46:20.419430+00:00",
-   "saida": "04:15"
+   "quando": "2026-12-15T07:12:36.187177+00:00",
+   "saida": "10:15"
   },
   "CGR-CNF-2027-07-12": {
    "preco": null,
@@ -6433,8 +6421,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 594.0,
-   "quando": "2026-12-06T18:20:22.228650+00:00",
+   "preco": 648.0,
+   "quando": "2026-12-15T07:15:48.717611+00:00",
    "saida": "09:00"
   },
   "CGR-CNF-2027-08-02": {
@@ -6461,25 +6449,17 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 523.0,
-   "quando": "2026-12-06T18:37:09.438996+00:00",
+   "preco": 570.0,
+   "quando": "2026-12-15T07:17:00.990601+00:00",
    "saida": "04:10"
   },
   "CGR-CNF-2027-08-16": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 523.0,
-   "quando": "2026-12-06T18:37:38.391451+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:17:08.742877+00:00"
   },
   "CGR-CNF-2027-08-22": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 523.0,
-   "quando": "2026-12-06T18:39:09.716522+00:00",
-   "saida": "10:30"
+   "preco": null,
+   "quando": "2026-12-15T07:17:24.710605+00:00"
   },
   "CGR-CNF-2027-08-23": {
    "cia": "LATAM",
@@ -6490,12 +6470,8 @@
    "saida": "17:00"
   },
   "CGR-CNF-2027-08-29": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 523.0,
-   "quando": "2026-12-07T23:16:57.547003+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:50:10.545045+00:00"
   },
   "CGR-CNF-2027-08-30": {
    "cia": "LATAM",
@@ -6506,8 +6482,12 @@
    "saida": "09:30"
   },
   "CGR-CNF-2027-09-07": {
-   "preco": null,
-   "quando": "2026-12-07T23:17:41.785124+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 691.0,
+   "quando": "2026-12-15T07:52:45.168790+00:00",
+   "saida": "05:30"
   },
   "CGR-CNF-2027-09-08": {
    "cia": "Gol",
@@ -6602,12 +6582,8 @@
    "quando": "2026-12-14T01:17:51.582491+00:00"
   },
   "CNF-AEP-2027-04-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:27:08.272476+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:13:11.816093+00:00"
   },
   "CNF-AEP-2027-04-02": {
    "cia": "Gol + Aerolineas Argentinas",
@@ -6758,12 +6734,8 @@
    "saida": "08:00"
   },
   "CNF-AEP-2027-04-23": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1144.0,
-   "quando": "2026-12-03T12:12:11.980449+00:00",
-   "saida": "04:00"
+   "preco": null,
+   "quando": "2026-12-15T07:12:10.697717+00:00"
   },
   "CNF-AEP-2027-04-24": {
    "preco": null,
@@ -6954,12 +6926,8 @@
    "quando": "2026-12-14T01:38:29.701519+00:00"
   },
   "CNF-AEP-2027-05-24": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:43:45.813854+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:13:44.246775+00:00"
   },
   "CNF-AEP-2027-05-25": {
    "cia": "LATAM",
@@ -7017,8 +6985,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:45:34.005285+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:15.844403+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-06-02": {
@@ -7030,12 +6998,8 @@
    "saida": "04:00"
   },
   "CNF-AEP-2027-06-03": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:45:52.259663+00:00",
-   "saida": "11:15"
+   "preco": null,
+   "quando": "2026-12-15T07:14:18.045081+00:00"
   },
   "CNF-AEP-2027-06-04": {
    "cia": "LATAM",
@@ -7047,35 +7011,39 @@
   },
   "CNF-AEP-2027-06-05": {
    "preco": null,
-   "quando": "2026-12-04T18:46:18.626806+00:00"
+   "quando": "2026-12-15T07:14:24.947144+00:00"
   },
   "CNF-AEP-2027-06-06": {
-   "preco": null,
-   "quando": "2026-12-04T18:46:30.165471+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:31.564530+00:00",
+   "saida": "08:00"
   },
   "CNF-AEP-2027-06-07": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:46:44.058081+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:37.631697+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-06-08": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:29:43.756350+00:00",
-   "saida": "04:00"
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:19:11.287115+00:00",
+   "saida": "08:00"
   },
   "CNF-AEP-2027-06-09": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:49:23.358255+00:00",
-   "saida": "04:00"
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:15:04.595056+00:00",
+   "saida": "08:00"
   },
   "CNF-AEP-2027-06-10": {
    "cia": "LATAM",
@@ -7097,8 +7065,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:47:52.292905+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:50.217964+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-06-13": {
@@ -7113,8 +7081,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:38:52.492397+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:32:57.683533+00:00",
    "saida": "08:00"
   },
   "CNF-AEP-2027-06-15": {
@@ -7161,24 +7129,24 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:30:01.100475+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:19:24.500234+00:00",
    "saida": "08:00"
   },
   "CNF-AEP-2027-06-22": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:39:10.185755+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:33:08.369542+00:00",
    "saida": "08:00"
   },
   "CNF-AEP-2027-06-23": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:30:16.839653+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:19:37.457082+00:00",
    "saida": "19:00"
   },
   "CNF-AEP-2027-06-24": {
@@ -7186,16 +7154,28 @@
    "quando": "2026-12-05T18:30:28.586102+00:00"
   },
   "CNF-AEP-2027-06-25": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:39.275112+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:19:55.131222+00:00",
+   "saida": "04:00"
   },
   "CNF-AEP-2027-06-26": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:53.455841+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 1217.0,
+   "quando": "2026-12-15T07:20:10.379477+00:00",
+   "saida": "19:20"
   },
   "CNF-AEP-2027-06-27": {
-   "preco": null,
-   "quando": "2026-12-05T18:33:06.242448+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:20:16.897632+00:00",
+   "saida": "16:30"
   },
   "CNF-AEP-2027-06-28": {
    "preco": null,
@@ -7209,33 +7189,29 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:39:28.764117+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:35:27.518385+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-07-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:33:39.896361+00:00",
-   "saida": "04:00"
+   "preco": null,
+   "quando": "2026-12-15T07:20:47.801252+00:00"
   },
   "CNF-AEP-2027-07-02": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:39:30.652093+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:35:29.769001+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-07-03": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:34:05.352388+00:00",
-   "saida": "11:15"
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:23:03.533981+00:00",
+   "saida": "04:00"
   },
   "CNF-AEP-2027-07-04": {
    "cia": "LATAM",
@@ -7254,27 +7230,23 @@
    "saida": "04:00"
   },
   "CNF-AEP-2027-07-06": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:34:39.879670+00:00",
-   "saida": "04:00"
+   "preco": null,
+   "quando": "2026-12-15T07:25:29.187811+00:00"
   },
   "CNF-AEP-2027-07-07": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:34:49.509564+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:25:37.107943+00:00",
    "saida": "08:00"
   },
   "CNF-AEP-2027-07-08": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1213.0,
-   "quando": "2026-12-05T18:35:01.291339+00:00",
+   "preco": 1227.0,
+   "quando": "2026-12-15T07:25:46.014700+00:00",
    "saida": "18:00"
   },
   "CNF-AEP-2027-07-09": {
@@ -7283,7 +7255,7 @@
   },
   "CNF-AEP-2027-07-10": {
    "preco": null,
-   "quando": "2026-12-05T18:35:29.450184+00:00"
+   "quando": "2026-12-15T07:26:08.543343+00:00"
   },
   "CNF-AEP-2027-07-11": {
    "preco": null,
@@ -7301,21 +7273,25 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:39:48.485968+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:35:44.525768+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-07-14": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:36:28.449909+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:26:58.170634+00:00",
    "saida": "04:00"
   },
   "CNF-AEP-2027-07-15": {
-   "preco": null,
-   "quando": "2026-12-05T18:36:41.116663+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1227.0,
+   "quando": "2026-12-15T07:27:10.956487+00:00",
+   "saida": "18:00"
   },
   "CNF-AEP-2027-07-16": {
    "cia": "LATAM",
@@ -7345,17 +7321,17 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:37:34.266388+00:00",
-   "saida": "19:10"
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:27:55.251518+00:00",
+   "saida": "17:05"
   },
   "CNF-AEP-2027-07-20": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:37:47.242599+00:00",
-   "saida": "19:10"
+   "preco": 1227.0,
+   "quando": "2026-12-15T07:28:05.347153+00:00",
+   "saida": "18:00"
   },
   "CNF-AEP-2027-07-21": {
    "cia": "LATAM",
@@ -7366,12 +7342,8 @@
    "saida": "04:00"
   },
   "CNF-AEP-2027-07-22": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:38:15.512943+00:00",
-   "saida": "19:10"
+   "preco": null,
+   "quando": "2026-12-15T07:30:31.256348+00:00"
   },
   "CNF-AEP-2027-07-23": {
    "cia": "LATAM",
@@ -7894,52 +7866,36 @@
    "quando": "2026-12-11T03:11:01.474232+00:00"
   },
   "CNF-BPS-2027-01-07": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 825.0,
-   "quando": "2026-12-13T01:33:21.812358+00:00",
-   "saida": "09:50"
+   "preco": null,
+   "quando": "2026-12-15T07:09:29.464504+00:00"
   },
   "CNF-BPS-2027-01-08": {
    "preco": null,
-   "quando": "2026-12-13T01:39:22.566026+00:00"
+   "quando": "2026-12-15T07:11:04.443307+00:00"
   },
   "CNF-BPS-2027-01-14": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 733.0,
-   "quando": "2026-12-13T01:33:52.775597+00:00",
-   "saida": "09:50"
+   "preco": null,
+   "quando": "2026-12-15T07:09:54.301010+00:00"
   },
   "CNF-BPS-2027-01-15": {
+   "preco": null,
+   "quando": "2026-12-15T07:08:49.043479+00:00"
+  },
+  "CNF-BPS-2027-01-21": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 733.0,
-   "quando": "2026-12-13T01:30:35.915293+00:00",
-   "saida": "09:50"
-  },
-  "CNF-BPS-2027-01-21": {
-   "preco": null,
-   "quando": "2026-12-12T02:50:29.798337+00:00"
+   "quando": "2026-12-15T07:04:03.700105+00:00",
+   "saida": "06:20"
   },
   "CNF-BPS-2027-01-22": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 507.0,
-   "quando": "2026-12-13T01:33:06.301563+00:00",
-   "saida": "07:10"
+   "preco": null,
+   "quando": "2026-12-15T07:09:21.771586+00:00"
   },
   "CNF-BPS-2027-01-28": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 621.0,
-   "quando": "2026-12-07T23:39:48.342456+00:00",
-   "saida": "06:20"
+   "preco": null,
+   "quando": "2026-12-15T06:59:41.184207+00:00"
   },
   "CNF-BPS-2027-01-29": {
    "cia": "Gol",
@@ -8250,12 +8206,12 @@
    "saida": "07:10"
   },
   "CNF-BPS-2027-06-18": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 544.0,
-   "quando": "2026-12-05T18:52:38.515502+00:00",
-   "saida": "11:45"
+   "quando": "2026-12-15T07:13:03.081239+00:00",
+   "saida": "07:10"
   },
   "CNF-BPS-2027-06-24": {
    "cia": "Gol",
@@ -8293,25 +8249,25 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 942.0,
-   "quando": "2026-12-05T18:47:16.514022+00:00",
-   "saida": "05:30"
+   "preco": 1031.0,
+   "quando": "2026-12-15T07:12:38.389576+00:00",
+   "saida": "05:55"
   },
   "CNF-BPS-2027-07-16": {
    "preco": null,
    "quando": "2026-12-13T02:10:01.891877+00:00"
   },
   "CNF-BPS-2027-07-22": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 942.0,
-   "quando": "2026-12-05T18:49:29.294665+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:12:42.798897+00:00"
   },
   "CNF-BPS-2027-07-23": {
-   "preco": null,
-   "quando": "2026-12-06T18:36:06.064147+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 733.0,
+   "quando": "2026-12-15T07:16:47.353230+00:00",
+   "saida": "10:50"
   },
   "CNF-BPS-2027-07-29": {
    "preco": null,
@@ -8350,16 +8306,20 @@
    "quando": "2026-12-14T02:01:28.149129+00:00"
   },
   "CNF-BPS-2027-08-26": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 544.0,
-   "quando": "2026-12-06T18:40:08.049762+00:00",
-   "saida": "05:30"
+   "quando": "2026-12-15T07:17:42.714926+00:00",
+   "saida": "10:50"
   },
   "CNF-BPS-2027-08-27": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:30.502628+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 544.0,
+   "quando": "2026-12-15T07:17:59.781036+00:00",
+   "saida": "10:50"
   },
   "CNF-BPS-2027-09-02": {
    "cia": "Gol",
@@ -8371,7 +8331,7 @@
   },
   "CNF-BPS-2027-09-03": {
    "preco": null,
-   "quando": "2026-12-07T23:15:49.651041+00:00"
+   "quando": "2026-12-15T07:49:19.520001+00:00"
   },
   "CNF-BPS-2027-09-09": {
    "preco": null,
@@ -8418,12 +8378,8 @@
    "saida": "09:20"
   },
   "CNF-BPS-2027-09-30": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 544.0,
-   "quando": "2026-12-05T18:50:01.169949+00:00",
-   "saida": "10:50"
+   "preco": null,
+   "quando": "2026-12-15T07:12:44.320325+00:00"
   },
   "CNF-BPS-2027-10-01": {
    "cia": "Gol",
@@ -8506,15 +8462,19 @@
    "quando": "2026-12-14T01:25:43.445929+00:00"
   },
   "CNF-CGB-2026-12-19": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:45.495254+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1735.0,
+   "quando": "2026-12-15T07:10:42.149271+00:00",
+   "saida": "06:40"
   },
   "CNF-CGB-2026-12-20": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1454.0,
-   "quando": "2026-12-13T01:33:31.095027+00:00",
+   "preco": 1735.0,
+   "quando": "2026-12-15T07:09:37.863234+00:00",
    "saida": "06:40"
   },
   "CNF-CGB-2027-01-06": {
@@ -8787,7 +8747,7 @@
   },
   "CNF-CGB-2027-02-16": {
    "preco": null,
-   "quando": "2026-12-04T18:26:37.485180+00:00"
+   "quando": "2026-12-15T07:13:09.809179+00:00"
   },
   "CNF-CGB-2027-02-17": {
    "cia": "Gol",
@@ -9054,12 +9014,8 @@
    "saida": "16:05"
   },
   "CNF-CGB-2027-03-26": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 559.0,
-   "quando": "2026-12-03T12:25:17.369518+00:00",
-   "saida": "07:25"
+   "preco": null,
+   "quando": "2026-12-15T07:12:16.952733+00:00"
   },
   "CNF-CGB-2027-03-27": {
    "cia": "LATAM",
@@ -9099,7 +9055,7 @@
   },
   "CNF-CGB-2027-04-01": {
    "preco": null,
-   "quando": "2026-12-12T03:00:18.897430+00:00"
+   "quando": "2026-12-15T07:40:08.331189+00:00"
   },
   "CNF-CGB-2027-04-02": {
    "cia": "Gol",
@@ -9114,7 +9070,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T03:00:21.398000+00:00",
+   "quando": "2026-12-15T07:40:11.478761+00:00",
    "saida": "10:55"
   },
   "CNF-CGB-2027-04-04": {
@@ -9126,19 +9082,19 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T02:57:09.908197+00:00",
+   "quando": "2026-12-15T07:39:21.795174+00:00",
    "saida": "10:55"
   },
   "CNF-CGB-2027-04-06": {
    "preco": null,
-   "quando": "2026-12-12T03:00:23.365429+00:00"
+   "quando": "2026-12-15T07:40:12.754143+00:00"
   },
   "CNF-CGB-2027-04-07": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 516.0,
-   "quando": "2026-12-11T03:07:15.827805+00:00",
+   "preco": 523.0,
+   "quando": "2026-12-15T07:11:58.371095+00:00",
    "saida": "10:55"
   },
   "CNF-CGB-2027-04-08": {
@@ -9162,20 +9118,16 @@
    "moeda_original": "BRL",
    "paradas": 2,
    "preco": 523.0,
-   "quando": "2026-12-12T03:02:30.412632+00:00",
+   "quando": "2026-12-15T07:45:43.276324+00:00",
    "saida": "06:20"
   },
   "CNF-CGB-2027-04-11": {
    "preco": null,
-   "quando": "2026-12-12T02:56:16.070636+00:00"
+   "quando": "2026-12-15T07:38:42.314059+00:00"
   },
   "CNF-CGB-2027-04-12": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:56:18.128856+00:00",
-   "saida": "06:30"
+   "preco": null,
+   "quando": "2026-12-15T07:38:44.214854+00:00"
   },
   "CNF-CGB-2027-04-13": {
    "cia": "LATAM",
@@ -9194,23 +9146,27 @@
    "quando": "2026-12-13T01:31:38.931877+00:00"
   },
   "CNF-CGB-2027-04-16": {
-   "preco": null,
-   "quando": "2026-12-12T02:56:29.492735+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 571.0,
+   "quando": "2026-12-15T07:38:53.519855+00:00",
+   "saida": "06:30"
   },
   "CNF-CGB-2027-04-17": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T02:56:33.157431+00:00",
+   "quando": "2026-12-15T07:38:58.506801+00:00",
    "saida": "19:15"
   },
   "CNF-CGB-2027-04-18": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:56:38.680736+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:39:02.340364+00:00",
    "saida": "06:45"
   },
   "CNF-CGB-2027-04-19": {
@@ -9226,15 +9182,15 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T02:56:41.246302+00:00",
+   "quando": "2026-12-15T07:39:04.291812+00:00",
    "saida": "10:55"
   },
   "CNF-CGB-2027-04-21": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:56:43.201870+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:39:07.081976+00:00",
    "saida": "11:45"
   },
   "CNF-CGB-2027-04-22": {
@@ -9246,7 +9202,7 @@
    "moeda_original": "BRL",
    "paradas": 3,
    "preco": 523.0,
-   "quando": "2026-12-12T02:56:50.548532+00:00",
+   "quando": "2026-12-15T07:39:11.291330+00:00",
    "saida": "17:50"
   },
   "CNF-CGB-2027-04-24": {
@@ -9294,7 +9250,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T02:59:57.218716+00:00",
+   "quando": "2026-12-15T07:39:53.171997+00:00",
    "saida": "05:30"
   },
   "CNF-CGB-2027-05-01": {
@@ -9318,7 +9274,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T03:00:05.441991+00:00",
+   "quando": "2026-12-15T07:39:58.483039+00:00",
    "saida": "10:55"
   },
   "CNF-CGB-2027-05-04": {
@@ -9338,12 +9294,16 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T03:00:13.487190+00:00",
+   "quando": "2026-12-15T07:40:03.897597+00:00",
    "saida": "10:55"
   },
   "CNF-CGB-2027-05-07": {
-   "preco": null,
-   "quando": "2026-12-12T03:00:30.177479+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 523.0,
+   "quando": "2026-12-15T07:40:20.682214+00:00",
+   "saida": "05:30"
   },
   "CNF-CGB-2027-05-08": {
    "cia": "Gol",
@@ -9354,12 +9314,20 @@
    "saida": "10:55"
   },
   "CNF-CGB-2027-05-09": {
-   "preco": null,
-   "quando": "2026-12-12T03:00:37.693788+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 3,
+   "preco": 523.0,
+   "quando": "2026-12-15T07:40:24.572052+00:00",
+   "saida": "05:35"
   },
   "CNF-CGB-2027-05-10": {
-   "preco": null,
-   "quando": "2026-12-12T03:03:21.190596+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 523.0,
+   "quando": "2026-12-15T07:48:21.650468+00:00",
+   "saida": "10:55"
   },
   "CNF-CGB-2027-05-11": {
    "cia": "Gol",
@@ -9370,12 +9338,12 @@
    "saida": "05:25"
   },
   "CNF-CGB-2027-05-12": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:00:46.204463+00:00",
-   "saida": "06:30"
+   "paradas": 3,
+   "preco": 523.0,
+   "quando": "2026-12-15T07:40:29.329290+00:00",
+   "saida": "05:25"
   },
   "CNF-CGB-2027-05-13": {
    "cia": "Gol",
@@ -9396,10 +9364,10 @@
   "CNF-CGB-2027-05-15": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 523.0,
-   "quando": "2026-12-12T03:00:56.622991+00:00",
-   "saida": "10:55"
+   "quando": "2026-12-15T07:40:34.179175+00:00",
+   "saida": "06:20"
   },
   "CNF-CGB-2027-05-16": {
    "preco": null,
@@ -9426,7 +9394,7 @@
    "moeda_original": "BRL",
    "paradas": 2,
    "preco": 523.0,
-   "quando": "2026-12-12T02:57:14.733202+00:00",
+   "quando": "2026-12-15T07:39:26.693011+00:00",
    "saida": "05:25"
   },
   "CNF-CGB-2027-05-20": {
@@ -9438,8 +9406,12 @@
    "saida": "11:45"
   },
   "CNF-CGB-2027-05-21": {
-   "preco": null,
-   "quando": "2026-12-12T03:01:15.476121+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 571.0,
+   "quando": "2026-12-15T07:40:50.461454+00:00",
+   "saida": "06:30"
   },
   "CNF-CGB-2027-05-22": {
    "preco": null,
@@ -9449,8 +9421,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:01:24.829656+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:40:54.506725+00:00",
    "saida": "06:45"
   },
   "CNF-CGB-2027-05-24": {
@@ -9462,27 +9434,23 @@
    "saida": "08:00"
   },
   "CNF-CGB-2027-05-25": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:02:37.756700+00:00",
-   "saida": "06:30"
+   "preco": null,
+   "quando": "2026-12-15T07:45:49.867140+00:00"
   },
   "CNF-CGB-2027-05-26": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 594.0,
-   "quando": "2026-12-12T03:01:30.021589+00:00",
+   "preco": 648.0,
+   "quando": "2026-12-15T07:41:00.201796+00:00",
    "saida": "06:30"
   },
   "CNF-CGB-2027-05-27": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 3,
-   "preco": 586.0,
-   "quando": "2026-12-12T03:01:33.549450+00:00",
+   "preco": 593.0,
+   "quando": "2026-12-15T07:41:02.712392+00:00",
    "saida": "17:50"
   },
   "CNF-CGB-2027-05-28": {
@@ -9497,8 +9465,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:01:43.743431+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:41:08.729690+00:00",
    "saida": "11:45"
   },
   "CNF-CGB-2027-05-30": {
@@ -9526,24 +9494,16 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 523.0,
-   "quando": "2026-12-12T03:02:40.051481+00:00",
-   "saida": "10:55"
-  },
-  "CNF-CGB-2027-06-03": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 523.0,
-   "quando": "2026-12-12T03:01:59.651545+00:00",
+   "quando": "2026-12-15T07:45:52.069068+00:00",
    "saida": "17:50"
   },
+  "CNF-CGB-2027-06-03": {
+   "preco": null,
+   "quando": "2026-12-15T07:43:17.102440+00:00"
+  },
   "CNF-CGB-2027-06-04": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:02:44.895732+00:00",
-   "saida": "06:30"
+   "preco": null,
+   "quando": "2026-12-15T07:45:54.949021+00:00"
   },
   "CNF-CGB-2027-06-05": {
    "cia": "Gol",
@@ -9569,8 +9529,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:02:13.960568+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:45:27.415803+00:00",
    "saida": "06:30"
   },
   "CNF-CGB-2027-06-09": {
@@ -9578,24 +9538,24 @@
    "quando": "2026-12-13T01:48:50.343342+00:00"
   },
   "CNF-CGB-2027-06-10": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:03:23.091527+00:00",
-   "saida": "06:30"
+   "preco": null,
+   "quando": "2026-12-15T07:48:24.138768+00:00"
   },
   "CNF-CGB-2027-06-11": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:02:19.689849+00:00",
-   "saida": "06:30"
+   "preco": 571.0,
+   "quando": "2026-12-15T07:45:33.392011+00:00",
+   "saida": "19:00"
   },
   "CNF-CGB-2027-06-12": {
-   "preco": null,
-   "quando": "2026-12-12T03:02:49.069166+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 523.0,
+   "quando": "2026-12-15T07:46:00.534681+00:00",
+   "saida": "10:55"
   },
   "CNF-CGB-2027-06-13": {
    "preco": null,
@@ -9605,16 +9565,16 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:02:56.064247+00:00",
-   "saida": "19:10"
+   "preco": 571.0,
+   "quando": "2026-12-15T07:46:05.917290+00:00",
+   "saida": "11:15"
   },
   "CNF-CGB-2027-06-15": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T03:03:00.402941+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:46:07.742250+00:00",
    "saida": "11:45"
   },
   "CNF-CGB-2027-06-16": {
@@ -9641,9 +9601,9 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:57:34.849999+00:00",
-   "saida": "11:45"
+   "preco": 571.0,
+   "quando": "2026-12-15T07:39:41.290503+00:00",
+   "saida": "06:45"
   },
   "CNF-CGB-2027-06-20": {
    "preco": null,
@@ -9654,12 +9614,8 @@
    "quando": "2026-12-13T01:56:52.729373+00:00"
   },
   "CNF-CGB-2027-06-22": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 521.0,
-   "quando": "2026-12-10T00:27:15.522575+00:00",
-   "saida": "10:55"
+   "preco": null,
+   "quando": "2026-12-15T07:08:27.658085+00:00"
   },
   "CNF-CGB-2027-06-23": {
    "cia": "Gol",
@@ -9736,10 +9692,10 @@
   "CNF-CGB-2027-07-04": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 775.0,
-   "quando": "2026-12-12T02:57:36.928305+00:00",
-   "saida": "05:30"
+   "quando": "2026-12-15T07:39:43.489034+00:00",
+   "saida": "15:10"
   },
   "CNF-CGB-2027-07-05": {
    "cia": "Gol",
@@ -9768,10 +9724,10 @@
   "CNF-CGB-2027-07-08": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 775.0,
-   "quando": "2026-12-12T02:55:54.438233+00:00",
-   "saida": "17:50"
+   "quando": "2026-12-15T07:38:26.954052+00:00",
+   "saida": "06:15"
   },
   "CNF-CGB-2027-07-09": {
    "cia": "Gol",
@@ -9868,26 +9824,18 @@
   "CNF-CGB-2027-07-24": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 3,
-   "preco": 594.0,
-   "quando": "2026-12-12T02:54:01.492056+00:00",
-   "saida": "04:40"
+   "paradas": 2,
+   "preco": 775.0,
+   "quando": "2026-12-15T07:35:48.620013+00:00",
+   "saida": "13:55"
   },
   "CNF-CGB-2027-07-25": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 775.0,
-   "quando": "2026-12-11T03:02:56.569099+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:11:37.793981+00:00"
   },
   "CNF-CGB-2027-07-26": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 3,
-   "preco": 594.0,
-   "quando": "2026-12-11T03:03:03.209815+00:00",
-   "saida": "13:50"
+   "preco": null,
+   "quando": "2026-12-15T07:11:40.402816+00:00"
   },
   "CNF-CGB-2027-07-27": {
    "cia": "Gol",
@@ -9900,10 +9848,10 @@
   "CNF-CGB-2027-07-28": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 3,
-   "preco": 524.0,
-   "quando": "2026-12-11T03:03:10.164411+00:00",
-   "saida": "11:45"
+   "paradas": 1,
+   "preco": 775.0,
+   "quando": "2026-12-15T07:11:42.643363+00:00",
+   "saida": "05:30"
   },
   "CNF-CGB-2027-07-29": {
    "preco": null,
@@ -9926,12 +9874,8 @@
    "saida": "17:50"
   },
   "CNF-CGB-2027-08-01": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 594.0,
-   "quando": "2026-12-12T02:54:23.143558+00:00",
-   "saida": "17:50"
+   "preco": null,
+   "quando": "2026-12-15T07:38:06.201339+00:00"
   },
   "CNF-CGB-2027-08-02": {
    "cia": "Gol",
@@ -9978,15 +9922,19 @@
    "quando": "2026-12-14T01:53:26.979553+00:00"
   },
   "CNF-CGB-2027-08-09": {
-   "preco": null,
-   "quando": "2026-12-12T02:57:18.836679+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 524.0,
+   "quando": "2026-12-15T07:39:29.951260+00:00",
+   "saida": "17:50"
   },
   "CNF-CGB-2027-08-10": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:57:22.017514+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:39:32.166440+00:00",
    "saida": "11:45"
   },
   "CNF-CGB-2027-08-11": {
@@ -10008,18 +9956,18 @@
   "CNF-CGB-2027-08-13": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 2,
+   "paradas": 3,
    "preco": 524.0,
-   "quando": "2026-12-12T02:57:27.227638+00:00",
-   "saida": "17:50"
+   "quando": "2026-12-15T07:39:35.645563+00:00",
+   "saida": "11:30"
   },
   "CNF-CGB-2027-08-14": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 594.0,
-   "quando": "2026-12-11T03:06:07.405479+00:00",
-   "saida": "06:45"
+   "quando": "2026-12-15T07:11:49.002583+00:00",
+   "saida": "17:50"
   },
   "CNF-CGB-2027-08-15": {
    "preco": null,
@@ -10039,15 +9987,11 @@
   },
   "CNF-CGB-2027-08-18": {
    "preco": null,
-   "quando": "2026-12-11T03:06:23.450129+00:00"
+   "quando": "2026-12-15T07:11:50.757315+00:00"
   },
   "CNF-CGB-2027-08-19": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:54:33.507170+00:00",
-   "saida": "06:30"
+   "preco": null,
+   "quando": "2026-12-15T07:38:09.161478+00:00"
   },
   "CNF-CGB-2027-08-20": {
    "cia": "LATAM",
@@ -10074,23 +10018,23 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 594.0,
-   "quando": "2026-12-12T02:54:36.599304+00:00",
+   "quando": "2026-12-15T07:38:12.073679+00:00",
    "saida": "17:50"
   },
   "CNF-CGB-2027-08-24": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-11T03:06:40.871567+00:00",
-   "saida": "05:35"
+   "preco": 571.0,
+   "quando": "2026-12-15T07:11:55.900874+00:00",
+   "saida": "11:45"
   },
   "CNF-CGB-2027-08-25": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:56:05.516286+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:38:35.293288+00:00",
    "saida": "06:30"
   },
   "CNF-CGB-2027-08-26": {
@@ -10105,8 +10049,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 524.0,
-   "quando": "2026-12-12T02:56:02.180300+00:00",
+   "preco": 571.0,
+   "quando": "2026-12-15T07:38:32.969732+00:00",
    "saida": "06:30"
   },
   "CNF-CGB-2027-08-28": {
@@ -10122,7 +10066,7 @@
    "moeda_original": "BRL",
    "paradas": 2,
    "preco": 524.0,
-   "quando": "2026-12-12T02:54:41.748523+00:00",
+   "quando": "2026-12-15T07:38:15.089872+00:00",
    "saida": "17:50"
   },
   "CNF-CGB-2027-08-31": {
@@ -10415,7 +10359,7 @@
   },
   "CNF-CGB-2027-10-18": {
    "preco": null,
-   "quando": "2026-12-04T18:41:58.273241+00:00"
+   "quando": "2026-12-15T07:13:19.127035+00:00"
   },
   "CNF-CGB-2027-10-19": {
    "preco": null,
@@ -10507,7 +10451,7 @@
   },
   "CNF-CGB-2027-11-10": {
    "preco": null,
-   "quando": "2026-12-05T18:22:29.987758+00:00"
+   "quando": "2026-12-15T07:19:07.462674+00:00"
   },
   "CNF-CGB-2027-11-11": {
    "preco": null,
@@ -10541,6 +10485,14 @@
    "preco": null,
    "quando": "2026-12-14T01:17:55.855716+00:00"
   },
+  "CNF-CGB-2027-11-19": {
+   "preco": null,
+   "quando": "2026-12-15T06:59:11.886104+00:00"
+  },
+  "CNF-CGB-2027-11-20": {
+   "preco": null,
+   "quando": "2026-12-15T06:59:13.069526+00:00"
+  },
   "CNF-CGH-2027-01-07": {
    "cia": "Gol",
    "moeda_original": "BRL",
@@ -10550,24 +10502,16 @@
    "saida": "18:15"
   },
   "CNF-CGH-2027-01-08": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 336.0,
-   "quando": "2026-12-13T01:33:19.746376+00:00",
-   "saida": "14:40"
+   "preco": null,
+   "quando": "2026-12-15T07:09:27.567231+00:00"
   },
   "CNF-CGH-2027-01-14": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 284.0,
-   "quando": "2026-12-13T01:30:13.396864+00:00",
-   "saida": "14:05"
+   "preco": null,
+   "quando": "2026-12-15T07:08:32.846770+00:00"
   },
   "CNF-CGH-2027-01-15": {
    "preco": null,
-   "quando": "2026-12-13T01:33:55.000783+00:00"
+   "quando": "2026-12-15T07:09:55.766523+00:00"
   },
   "CNF-CGH-2027-01-21": {
    "cia": "Gol",
@@ -10582,16 +10526,12 @@
    "quando": "2026-12-14T01:26:18.875111+00:00"
   },
   "CNF-CGH-2027-01-28": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 337.0,
-   "quando": "2026-12-07T23:39:26.661435+00:00",
-   "saida": "13:40"
+   "preco": null,
+   "quando": "2026-12-15T06:59:19.835455+00:00"
   },
   "CNF-CGH-2027-01-29": {
    "preco": null,
-   "quando": "2026-12-07T23:39:59.211509+00:00"
+   "quando": "2026-12-15T06:59:48.728514+00:00"
   },
   "CNF-CGH-2027-02-04": {
    "preco": null,
@@ -10970,8 +10910,12 @@
    "saida": "09:35"
   },
   "CNF-CGH-2027-08-05": {
-   "preco": null,
-   "quando": "2026-12-06T18:20:54.117349+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 211.0,
+   "quando": "2026-12-15T07:15:55.125144+00:00",
+   "saida": "11:30"
   },
   "CNF-CGH-2027-08-06": {
    "cia": "LATAM",
@@ -11014,20 +10958,24 @@
    "saida": "06:30"
   },
   "CNF-CGH-2027-08-27": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:09.733313+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 211.0,
+   "quando": "2026-12-15T07:17:44.601151+00:00",
+   "saida": "13:50"
   },
   "CNF-CGH-2027-09-02": {
    "preco": null,
-   "quando": "2026-12-06T18:41:16.902244+00:00"
+   "quando": "2026-12-15T07:18:42.305868+00:00"
   },
   "CNF-CGH-2027-09-03": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
    "preco": 789.0,
-   "quando": "2026-12-07T23:15:25.807738+00:00",
-   "saida": "13:50"
+   "quando": "2026-12-15T07:48:58.906326+00:00",
+   "saida": "11:30"
   },
   "CNF-CGH-2027-09-09": {
    "cia": "LATAM",
@@ -11159,39 +11107,39 @@
   },
   "CNF-CGR-2027-01-08": {
    "preco": null,
-   "quando": "2026-12-13T01:39:24.094047+00:00"
+   "quando": "2026-12-15T07:11:05.978349+00:00"
   },
   "CNF-CGR-2027-01-14": {
-   "preco": null,
-   "quando": "2026-12-13T01:30:15.099225+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 672.0,
+   "quando": "2026-12-15T07:08:35.451106+00:00",
+   "saida": "08:15"
   },
   "CNF-CGR-2027-01-15": {
    "preco": null,
    "quando": "2026-12-13T01:36:09.278334+00:00"
   },
   "CNF-CGR-2027-01-21": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 568.0,
-   "quando": "2026-12-13T01:30:50.374020+00:00",
-   "saida": "06:00"
+   "preco": 672.0,
+   "quando": "2026-12-15T07:09:00.213127+00:00",
+   "saida": "09:50"
   },
   "CNF-CGR-2027-01-22": {
    "preco": null,
    "quando": "2026-12-14T01:26:35.641146+00:00"
   },
   "CNF-CGR-2027-01-28": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 674.0,
-   "quando": "2026-12-07T23:39:50.710681+00:00",
-   "saida": "09:35"
+   "preco": null,
+   "quando": "2026-12-15T06:59:42.788683+00:00"
   },
   "CNF-CGR-2027-01-29": {
    "preco": null,
-   "quando": "2026-12-07T23:40:27.035665+00:00"
+   "quando": "2026-12-15T07:02:11.668667+00:00"
   },
   "CNF-CGR-2027-02-04": {
    "cia": "LATAM",
@@ -11546,16 +11494,16 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 686.0,
-   "quando": "2026-12-05T18:57:09.678970+00:00",
-   "saida": "17:05"
+   "quando": "2026-12-15T07:13:08.353588+00:00",
+   "saida": "05:30"
   },
   "CNF-CGR-2027-08-05": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 559.0,
-   "quando": "2026-12-07T23:14:09.585744+00:00",
-   "saida": "05:55"
+   "preco": 610.0,
+   "quando": "2026-12-15T07:48:29.157174+00:00",
+   "saida": "19:10"
   },
   "CNF-CGR-2027-08-06": {
    "preco": null,
@@ -11570,12 +11518,8 @@
    "saida": "04:00"
   },
   "CNF-CGR-2027-08-13": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 518.0,
-   "quando": "2026-12-06T18:36:35.232736+00:00",
-   "saida": "04:00"
+   "preco": null,
+   "quando": "2026-12-15T07:16:54.525621+00:00"
   },
   "CNF-CGR-2027-08-19": {
    "preco": null,
@@ -11602,20 +11546,20 @@
    "saida": "04:00"
   },
   "CNF-CGR-2027-09-02": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 518.0,
-   "quando": "2026-12-07T23:15:19.136123+00:00",
-   "saida": "04:00"
+   "paradas": 3,
+   "preco": 559.0,
+   "quando": "2026-12-15T07:48:51.830483+00:00",
+   "saida": "19:15"
   },
   "CNF-CGR-2027-09-03": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1657.0,
-   "quando": "2026-12-07T23:17:12.644844+00:00",
-   "saida": "08:15"
+   "paradas": 2,
+   "preco": 686.0,
+   "quando": "2026-12-15T07:50:22.819379+00:00",
+   "saida": "11:45"
   },
   "CNF-CGR-2027-09-09": {
    "cia": "Azul",
@@ -11714,20 +11658,16 @@
    "quando": "2026-12-11T02:54:19.329845+00:00"
   },
   "CNF-CWB-2027-01-07": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 705.0,
-   "quando": "2026-12-12T02:49:29.268521+00:00",
-   "saida": "09:50"
+   "preco": null,
+   "quando": "2026-12-15T07:03:52.400563+00:00"
   },
   "CNF-CWB-2027-01-08": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 705.0,
-   "quando": "2026-12-13T01:39:18.610012+00:00",
-   "saida": "14:40"
+   "quando": "2026-12-15T07:11:00.006115+00:00",
+   "saida": "06:25"
   },
   "CNF-CWB-2027-01-14": {
    "preco": null,
@@ -11758,8 +11698,12 @@
    "saida": "06:25"
   },
   "CNF-CWB-2027-01-28": {
-   "preco": null,
-   "quando": "2026-12-07T23:39:36.894067+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 460.0,
+   "quando": "2026-12-15T06:59:31.292868+00:00",
+   "saida": "06:55"
   },
   "CNF-CWB-2027-01-29": {
    "cia": "Gol",
@@ -12135,7 +12079,7 @@
   },
   "CNF-CWB-2027-08-05": {
    "preco": null,
-   "quando": "2026-12-06T18:21:05.003653+00:00"
+   "quando": "2026-12-15T07:15:56.694529+00:00"
   },
   "CNF-CWB-2027-08-06": {
    "preco": null,
@@ -12186,15 +12130,19 @@
    "saida": "05:35"
   },
   "CNF-CWB-2027-09-02": {
-   "preco": null,
-   "quando": "2026-12-06T18:41:25.851762+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 311.0,
+   "quando": "2026-12-15T07:18:51.730696+00:00",
+   "saida": "05:25"
   },
   "CNF-CWB-2027-09-03": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 864.0,
-   "quando": "2026-12-07T23:15:39.319633+00:00",
+   "quando": "2026-12-15T07:49:11.542950+00:00",
    "saida": "13:50"
   },
   "CNF-CWB-2027-09-09": {
@@ -12369,8 +12317,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1144.0,
-   "quando": "2026-12-03T12:09:08.699951+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:12:00.701882+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-04-09": {
@@ -12446,12 +12394,8 @@
    "saida": "08:00"
   },
   "CNF-EZE-2027-04-20": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:42:00.178066+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:13:20.477206+00:00"
   },
   "CNF-EZE-2027-04-21": {
    "preco": null,
@@ -12499,7 +12443,7 @@
   },
   "CNF-EZE-2027-04-27": {
    "preco": null,
-   "quando": "2026-12-03T12:22:14.997078+00:00"
+   "quando": "2026-12-15T07:12:15.323500+00:00"
   },
   "CNF-EZE-2027-04-28": {
    "cia": "LATAM",
@@ -12678,12 +12622,8 @@
    "saida": "08:00"
   },
   "CNF-EZE-2027-05-23": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:43:34.886575+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:13:39.606478+00:00"
   },
   "CNF-EZE-2027-05-24": {
    "preco": null,
@@ -12713,24 +12653,24 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:44:34.258993+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:13:54.187847+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-05-29": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1136.0,
-   "quando": "2026-12-04T18:44:44.645883+00:00",
+   "preco": 1167.0,
+   "quando": "2026-12-15T07:13:59.558022+00:00",
    "saida": "10:15"
   },
   "CNF-EZE-2027-05-30": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:44:59.225369+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:04.852554+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-05-31": {
@@ -12753,8 +12693,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:49:11.673814+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:15:02.350219+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-06-04": {
@@ -12769,8 +12709,8 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1114.0,
-   "quando": "2026-12-04T18:46:16.237841+00:00",
+   "preco": 1167.0,
+   "quando": "2026-12-15T07:14:23.303097+00:00",
    "saida": "10:15"
   },
   "CNF-EZE-2027-06-06": {
@@ -12785,16 +12725,16 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:46:40.931370+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:35.595491+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-06-08": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:46:56.201764+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:14:42.325909+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-06-09": {
@@ -12830,12 +12770,8 @@
    "saida": "10:15"
   },
   "CNF-EZE-2027-06-13": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:38:48.001698+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:32:53.707127+00:00"
   },
   "CNF-EZE-2027-06-14": {
    "preco": null,
@@ -12850,12 +12786,8 @@
    "saida": "08:00"
   },
   "CNF-EZE-2027-06-16": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1147.0,
-   "quando": "2026-12-04T18:50:01.275719+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:15:12.929028+00:00"
   },
   "CNF-EZE-2027-06-17": {
    "cia": "LATAM",
@@ -12894,15 +12826,19 @@
    "saida": "08:00"
   },
   "CNF-EZE-2027-06-22": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:08.487206+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:19:31.516397+00:00",
+   "saida": "08:00"
   },
   "CNF-EZE-2027-06-23": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:39:12.507898+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:33:11.254143+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-06-24": {
@@ -12911,11 +12847,15 @@
   },
   "CNF-EZE-2027-06-25": {
    "preco": null,
-   "quando": "2026-12-05T18:30:37.862713+00:00"
+   "quando": "2026-12-15T07:19:53.160712+00:00"
   },
   "CNF-EZE-2027-06-26": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:51.998251+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 1167.0,
+   "quando": "2026-12-15T07:20:08.214182+00:00",
+   "saida": "10:15"
   },
   "CNF-EZE-2027-06-27": {
    "cia": "LATAM",
@@ -12938,16 +12878,20 @@
    "quando": "2026-12-05T18:33:20.080595+00:00"
   },
   "CNF-EZE-2027-06-30": {
-   "preco": null,
-   "quando": "2026-12-05T18:33:29.359064+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1494.0,
+   "quando": "2026-12-15T07:20:38.312491+00:00",
+   "saida": "14:45"
   },
   "CNF-EZE-2027-07-01": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1237.0,
-   "quando": "2026-12-05T18:33:37.736381+00:00",
-   "saida": "05:30"
+   "preco": 1368.0,
+   "quando": "2026-12-15T07:20:45.165412+00:00",
+   "saida": "07:25"
   },
   "CNF-EZE-2027-07-02": {
    "cia": "LATAM",
@@ -12969,8 +12913,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:34:13.479672+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:23:10.899253+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-07-05": {
@@ -12982,35 +12926,31 @@
    "saida": "08:00"
   },
   "CNF-EZE-2027-07-06": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:34:37.201375+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:25:27.002224+00:00"
   },
   "CNF-EZE-2027-07-07": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:34:46.742239+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:25:34.683884+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-07-08": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:39:40.040157+00:00",
-   "saida": "05:30"
+   "preco": 1252.0,
+   "quando": "2026-12-15T07:35:37.944365+00:00",
+   "saida": "08:00"
   },
   "CNF-EZE-2027-07-09": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:35:16.135778+00:00",
+   "preco": 1252.0,
+   "quando": "2026-12-15T07:25:57.342841+00:00",
    "saida": "07:25"
   },
   "CNF-EZE-2027-07-10": {
@@ -13025,16 +12965,16 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:35:39.093712+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:26:17.904996+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-07-12": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:35:54.897514+00:00",
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:26:30.927157+00:00",
    "saida": "08:00"
   },
   "CNF-EZE-2027-07-13": {
@@ -13042,8 +12982,12 @@
    "quando": "2026-12-05T18:36:12.062043+00:00"
   },
   "CNF-EZE-2027-07-14": {
-   "preco": null,
-   "quando": "2026-12-05T18:36:25.828694+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1177.0,
+   "quando": "2026-12-15T07:26:55.512541+00:00",
+   "saida": "08:00"
   },
   "CNF-EZE-2027-07-15": {
    "preco": null,
@@ -13053,9 +12997,9 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1351.0,
-   "quando": "2026-12-05T18:36:54.174464+00:00",
-   "saida": "13:10"
+   "preco": 1494.0,
+   "quando": "2026-12-15T07:27:23.713816+00:00",
+   "saida": "08:00"
   },
   "CNF-EZE-2027-07-17": {
    "cia": "LATAM",
@@ -13069,17 +13013,13 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:37:18.043949+00:00",
+   "preco": 1494.0,
+   "quando": "2026-12-15T07:27:43.757345+00:00",
    "saida": "16:30"
   },
   "CNF-EZE-2027-07-19": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:37:31.671861+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:27:52.217341+00:00"
   },
   "CNF-EZE-2027-07-20": {
    "cia": "LATAM",
@@ -13098,12 +13038,8 @@
    "saida": "08:00"
   },
   "CNF-EZE-2027-07-22": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1163.0,
-   "quando": "2026-12-05T18:38:13.497611+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:30:28.815933+00:00"
   },
   "CNF-EZE-2027-07-23": {
    "cia": "LATAM",
@@ -13622,12 +13558,8 @@
    "saida": "09:00"
   },
   "CNF-FLN-2027-01-15": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 410.0,
-   "quando": "2026-12-12T02:49:21.061736+00:00",
-   "saida": "06:25"
+   "preco": null,
+   "quando": "2026-12-15T07:03:49.896735+00:00"
   },
   "CNF-FLN-2027-01-21": {
    "cia": "Gol",
@@ -13647,11 +13579,11 @@
   },
   "CNF-FLN-2027-01-28": {
    "preco": null,
-   "quando": "2026-12-07T23:39:41.189128+00:00"
+   "quando": "2026-12-15T06:59:34.981477+00:00"
   },
   "CNF-FLN-2027-01-29": {
    "preco": null,
-   "quando": "2026-12-07T23:40:16.395568+00:00"
+   "quando": "2026-12-15T07:00:04.764467+00:00"
   },
   "CNF-FLN-2027-02-04": {
    "cia": "Gol",
@@ -13954,7 +13886,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 311.0,
-   "quando": "2026-12-05T18:41:20.961683+00:00",
+   "quando": "2026-12-15T07:12:21.733912+00:00",
    "saida": "07:10"
   },
   "CNF-FLN-2027-06-25": {
@@ -14054,8 +13986,8 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 311.0,
-   "quando": "2026-12-06T18:23:54.409057+00:00",
-   "saida": "07:10"
+   "quando": "2026-12-15T07:16:33.263637+00:00",
+   "saida": "11:30"
   },
   "CNF-FLN-2027-08-19": {
    "preco": null,
@@ -14071,7 +14003,7 @@
   },
   "CNF-FLN-2027-08-26": {
    "preco": null,
-   "quando": "2026-12-07T23:16:33.980124+00:00"
+   "quando": "2026-12-15T07:49:56.114772+00:00"
   },
   "CNF-FLN-2027-08-27": {
    "cia": "Gol",
@@ -14089,8 +14021,8 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 2,
-   "preco": 494.0,
-   "quando": "2026-12-07T23:15:45.665338+00:00",
+   "preco": 462.0,
+   "quando": "2026-12-15T07:49:16.858288+00:00",
    "saida": "11:45"
   },
   "CNF-FLN-2027-09-09": {
@@ -14130,12 +14062,8 @@
    "quando": "2026-12-14T01:59:28.847872+00:00"
   },
   "CNF-FLN-2027-10-01": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 311.0,
-   "quando": "2026-12-05T18:50:29.716945+00:00",
-   "saida": "11:30"
+   "preco": null,
+   "quando": "2026-12-15T07:12:49.292616+00:00"
   },
   "CNF-FLN-2027-10-07": {
    "preco": null,
@@ -14210,44 +14138,36 @@
    "saida": "13:00"
   },
   "CNF-GIG-2027-01-14": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 494.0,
-   "quando": "2026-12-13T01:33:38.116507+00:00",
-   "saida": "23:30"
+   "paradas": 1,
+   "preco": 537.0,
+   "quando": "2026-12-15T07:09:45.165396+00:00",
+   "saida": "12:10"
   },
   "CNF-GIG-2027-01-15": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 385.0,
-   "quando": "2026-12-13T01:33:58.344431+00:00",
-   "saida": "15:05"
+   "preco": null,
+   "quando": "2026-12-15T07:09:58.152941+00:00"
   },
   "CNF-GIG-2027-01-21": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 385.0,
-   "quando": "2026-12-12T02:48:12.154496+00:00",
-   "saida": "06:10"
+   "preco": null,
+   "quando": "2026-12-15T07:03:31.712942+00:00"
   },
   "CNF-GIG-2027-01-22": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 385.0,
-   "quando": "2026-12-13T01:33:01.690077+00:00",
-   "saida": "06:50"
+   "preco": null,
+   "quando": "2026-12-15T07:09:17.082424+00:00"
   },
   "CNF-GIG-2027-01-28": {
    "preco": null,
    "quando": "2026-12-07T23:39:29.803837+00:00"
   },
   "CNF-GIG-2027-01-29": {
-   "preco": null,
-   "quando": "2026-12-07T23:40:03.625500+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 499.0,
+   "quando": "2026-12-15T06:59:54.073191+00:00",
+   "saida": "06:50"
   },
   "CNF-GIG-2027-02-04": {
    "cia": "Gol",
@@ -14635,7 +14555,7 @@
   },
   "CNF-GIG-2027-08-06": {
    "preco": null,
-   "quando": "2026-12-06T18:21:24.657878+00:00"
+   "quando": "2026-12-15T07:15:58.460648+00:00"
   },
   "CNF-GIG-2027-08-12": {
    "preco": null,
@@ -14655,7 +14575,7 @@
   },
   "CNF-GIG-2027-08-20": {
    "preco": null,
-   "quando": "2026-12-06T18:38:20.202283+00:00"
+   "quando": "2026-12-15T07:17:18.091738+00:00"
   },
   "CNF-GIG-2027-08-26": {
    "cia": "Gol",
@@ -14682,12 +14602,8 @@
    "saida": "10:50"
   },
   "CNF-GIG-2027-09-03": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 515.0,
-   "quando": "2026-12-07T23:15:31.057071+00:00",
-   "saida": "11:45"
+   "preco": null,
+   "quando": "2026-12-15T07:49:02.722060+00:00"
   },
   "CNF-GIG-2027-09-09": {
    "cia": "Gol",
@@ -14814,24 +14730,24 @@
    "quando": "2026-12-12T02:47:38.149012+00:00"
   },
   "CNF-GRU-2027-01-07": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 418.0,
-   "quando": "2026-12-13T01:36:57.664786+00:00",
-   "saida": "11:50"
+   "preco": 431.0,
+   "quando": "2026-12-15T07:10:46.636115+00:00",
+   "saida": "18:25"
   },
   "CNF-GRU-2027-01-08": {
-   "preco": null,
-   "quando": "2026-12-13T01:39:12.268933+00:00"
-  },
-  "CNF-GRU-2027-01-14": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 265.0,
-   "quando": "2026-12-13T01:33:33.363870+00:00",
-   "saida": "11:50"
+   "preco": 431.0,
+   "quando": "2026-12-15T07:10:55.812713+00:00",
+   "saida": "06:25"
+  },
+  "CNF-GRU-2027-01-14": {
+   "preco": null,
+   "quando": "2026-12-15T07:09:40.042222+00:00"
   },
   "CNF-GRU-2027-01-15": {
    "cia": "Azul",
@@ -14842,12 +14758,8 @@
    "saida": "17:40"
   },
   "CNF-GRU-2027-01-21": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 265.0,
-   "quando": "2026-12-13T01:30:42.544615+00:00",
-   "saida": "06:10"
+   "preco": null,
+   "quando": "2026-12-15T07:08:53.254890+00:00"
   },
   "CNF-GRU-2027-01-22": {
    "cia": "Azul",
@@ -14866,12 +14778,8 @@
    "saida": "06:10"
   },
   "CNF-GRU-2027-01-29": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 285.0,
-   "quando": "2026-12-07T23:39:56.680719+00:00",
-   "saida": "07:50"
+   "preco": null,
+   "quando": "2026-12-15T06:59:46.921596+00:00"
   },
   "CNF-GRU-2027-02-04": {
    "cia": "Gol",
@@ -15225,9 +15133,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 374.0,
-   "quando": "2026-12-06T18:19:43.578532+00:00",
-   "saida": "19:15"
+   "preco": 445.0,
+   "quando": "2026-12-15T07:15:33.855388+00:00",
+   "saida": "05:30"
   },
   "CNF-GRU-2027-07-22": {
    "preco": null,
@@ -15299,11 +15207,15 @@
   },
   "CNF-GRU-2027-08-26": {
    "preco": null,
-   "quando": "2026-12-07T23:16:31.609225+00:00"
+   "quando": "2026-12-15T07:49:54.339181+00:00"
   },
   "CNF-GRU-2027-08-27": {
-   "preco": null,
-   "quando": "2026-12-07T23:16:41.606516+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 211.0,
+   "quando": "2026-12-15T07:50:02.818807+00:00",
+   "saida": "10:55"
   },
   "CNF-GRU-2027-09-02": {
    "preco": null,
@@ -15450,20 +15362,12 @@
    "quando": "2026-12-14T01:25:11.822289+00:00"
   },
   "CNF-IGU-2027-01-08": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 991.0,
-   "quando": "2026-12-12T02:49:53.958076+00:00",
-   "saida": "06:05"
+   "preco": null,
+   "quando": "2026-12-15T07:03:54.066352+00:00"
   },
   "CNF-IGU-2027-01-14": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 684.0,
-   "quando": "2026-12-13T01:33:44.460776+00:00",
-   "saida": "21:35"
+   "preco": null,
+   "quando": "2026-12-15T07:09:49.656423+00:00"
   },
   "CNF-IGU-2027-01-15": {
    "cia": "Azul",
@@ -15474,12 +15378,8 @@
    "saida": "12:00"
   },
   "CNF-IGU-2027-01-21": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 704.0,
-   "quando": "2026-12-13T01:30:47.598397+00:00",
-   "saida": "13:35"
+   "preco": null,
+   "quando": "2026-12-15T07:08:57.011631+00:00"
   },
   "CNF-IGU-2027-01-22": {
    "cia": "Azul",
@@ -15494,12 +15394,12 @@
    "quando": "2026-12-07T23:39:39.213185+00:00"
   },
   "CNF-IGU-2027-01-29": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 895.0,
-   "quando": "2026-12-07T23:40:14.960497+00:00",
-   "saida": "09:25"
+   "preco": 947.0,
+   "quando": "2026-12-15T07:00:02.174672+00:00",
+   "saida": "06:25"
   },
   "CNF-IGU-2027-02-04": {
    "cia": "Azul",
@@ -15850,12 +15750,8 @@
    "saida": "05:30"
   },
   "CNF-IGU-2027-07-22": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1297.0,
-   "quando": "2026-12-05T18:49:19.667573+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:12:40.312175+00:00"
   },
   "CNF-IGU-2027-07-23": {
    "preco": null,
@@ -15885,8 +15781,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 762.0,
-   "quando": "2026-12-06T18:21:32.296132+00:00",
+   "preco": 833.0,
+   "quando": "2026-12-15T07:16:00.957167+00:00",
    "saida": "05:30"
   },
   "CNF-IGU-2027-08-12": {
@@ -15897,9 +15793,9 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 762.0,
-   "quando": "2026-12-06T18:23:50.859672+00:00",
-   "saida": "06:30"
+   "preco": 833.0,
+   "quando": "2026-12-15T07:16:29.994704+00:00",
+   "saida": "05:30"
   },
   "CNF-IGU-2027-08-19": {
    "preco": null,
@@ -15918,20 +15814,24 @@
    "saida": "05:25"
   },
   "CNF-IGU-2027-08-27": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:23.056764+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 762.0,
+   "quando": "2026-12-15T07:17:55.587459+00:00",
+   "saida": "19:15"
   },
   "CNF-IGU-2027-09-02": {
    "preco": null,
    "quando": "2026-12-06T18:41:28.506030+00:00"
   },
   "CNF-IGU-2027-09-03": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 1315.0,
-   "quando": "2026-12-07T23:15:43.224898+00:00",
-   "saida": "05:30"
+   "quando": "2026-12-15T07:49:13.481535+00:00",
+   "saida": "11:45"
   },
   "CNF-IGU-2027-09-09": {
    "cia": "LATAM",
@@ -16054,12 +15954,16 @@
    "quando": "2026-12-11T02:54:09.295796+00:00"
   },
   "CNF-NVT-2027-01-07": {
-   "preco": null,
-   "quando": "2026-12-13T01:39:10.180464+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 503.0,
+   "quando": "2026-12-15T07:10:53.005180+00:00",
+   "saida": "06:30"
   },
   "CNF-NVT-2027-01-08": {
    "preco": null,
-   "quando": "2026-12-13T01:39:20.721687+00:00"
+   "quando": "2026-12-15T07:11:01.839273+00:00"
   },
   "CNF-NVT-2027-01-14": {
    "cia": "Gol",
@@ -16074,7 +15978,7 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 462.0,
-   "quando": "2026-12-08T21:33:59.208202+00:00",
+   "quando": "2026-12-15T07:03:03.720496+00:00",
    "saida": "08:15"
   },
   "CNF-NVT-2027-01-21": {
@@ -16082,8 +15986,8 @@
    "moeda_original": "BRL",
    "paradas": 2,
    "preco": 418.0,
-   "quando": "2026-12-12T02:50:24.853597+00:00",
-   "saida": "06:10"
+   "quando": "2026-12-15T07:04:00.880165+00:00",
+   "saida": "06:55"
   },
   "CNF-NVT-2027-01-22": {
    "cia": "Gol",
@@ -16094,12 +15998,8 @@
    "saida": "14:05"
   },
   "CNF-NVT-2027-01-28": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 501.0,
-   "quando": "2026-12-07T23:39:43.541920+00:00",
-   "saida": "06:25"
+   "preco": null,
+   "quando": "2026-12-15T06:59:37.531157+00:00"
   },
   "CNF-NVT-2027-01-29": {
    "cia": "LATAM",
@@ -16439,23 +16339,19 @@
   },
   "CNF-NVT-2027-07-23": {
    "preco": null,
-   "quando": "2026-12-07T23:16:04.637888+00:00"
+   "quando": "2026-12-15T07:49:32.590250+00:00"
   },
   "CNF-NVT-2027-07-29": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 523.0,
-   "quando": "2026-12-07T23:16:11.752189+00:00",
-   "saida": "18:20"
+   "preco": null,
+   "quando": "2026-12-15T07:49:36.065441+00:00"
   },
   "CNF-NVT-2027-07-30": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 462.0,
-   "quando": "2026-12-07T23:16:14.121403+00:00",
-   "saida": "13:50"
+   "quando": "2026-12-15T07:49:38.373890+00:00",
+   "saida": "05:25"
   },
   "CNF-NVT-2027-08-05": {
    "preco": null,
@@ -16466,12 +16362,8 @@
    "quando": "2026-12-06T18:21:36.319162+00:00"
   },
   "CNF-NVT-2027-08-12": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 386.0,
-   "quando": "2026-12-07T23:16:21.122210+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:49:43.396888+00:00"
   },
   "CNF-NVT-2027-08-13": {
    "preco": null,
@@ -16479,7 +16371,7 @@
   },
   "CNF-NVT-2027-08-19": {
    "preco": null,
-   "quando": "2026-12-06T18:38:02.699979+00:00"
+   "quando": "2026-12-15T07:17:12.008783+00:00"
   },
   "CNF-NVT-2027-08-20": {
    "cia": "Gol",
@@ -16502,16 +16394,12 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 311.0,
-   "quando": "2026-12-06T18:40:26.220883+00:00",
+   "quando": "2026-12-15T07:17:57.526100+00:00",
    "saida": "05:25"
   },
   "CNF-NVT-2027-09-02": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 311.0,
-   "quando": "2026-12-06T18:41:34.314302+00:00",
-   "saida": "05:25"
+   "preco": null,
+   "quando": "2026-12-15T07:18:58.532956+00:00"
   },
   "CNF-NVT-2027-09-03": {
    "preco": null,
@@ -16646,12 +16534,8 @@
    "quando": "2026-12-12T02:47:43.939971+00:00"
   },
   "CNF-OPS-2026-12-18": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1655.0,
-   "quando": "2026-12-13T01:33:16.803639+00:00",
-   "saida": "06:00"
+   "preco": null,
+   "quando": "2026-12-15T07:09:26.161809+00:00"
   },
   "CNF-OPS-2026-12-19": {
    "preco": null,
@@ -16671,15 +16555,11 @@
   },
   "CNF-PMW-2027-01-08": {
    "preco": null,
-   "quando": "2026-12-13T01:39:25.626114+00:00"
+   "quando": "2026-12-15T07:11:07.980443+00:00"
   },
   "CNF-PMW-2027-01-14": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 472.0,
-   "quando": "2026-12-13T01:30:30.244041+00:00",
-   "saida": "23:55"
+   "preco": null,
+   "quando": "2026-12-15T07:08:45.388657+00:00"
   },
   "CNF-PMW-2027-01-15": {
    "cia": "Azul",
@@ -16690,24 +16570,16 @@
    "saida": "23:55"
   },
   "CNF-PMW-2027-01-21": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 528.0,
-   "quando": "2026-12-13T01:32:56.697696+00:00",
-   "saida": "23:55"
+   "preco": null,
+   "quando": "2026-12-15T07:09:14.719621+00:00"
   },
   "CNF-PMW-2027-01-22": {
    "preco": null,
    "quando": "2026-12-14T01:26:37.096023+00:00"
   },
   "CNF-PMW-2027-01-28": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 578.0,
-   "quando": "2026-12-07T23:39:54.294009+00:00",
-   "saida": "16:55"
+   "preco": null,
+   "quando": "2026-12-15T06:59:44.587380+00:00"
   },
   "CNF-PMW-2027-01-29": {
    "cia": "LATAM",
@@ -17041,9 +16913,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 2,
-   "preco": 617.0,
-   "quando": "2026-12-05T18:45:58.690236+00:00",
-   "saida": "10:55"
+   "preco": 837.0,
+   "quando": "2026-12-15T07:12:29.738514+00:00",
+   "saida": "15:05"
   },
   "CNF-PMW-2027-07-15": {
    "preco": null,
@@ -17118,16 +16990,24 @@
    "quando": "2026-12-14T02:01:32.893036+00:00"
   },
   "CNF-PMW-2027-08-26": {
-   "preco": null,
-   "quando": "2026-12-07T23:16:39.561513+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 487.0,
+   "quando": "2026-12-15T07:49:59.801555+00:00",
+   "saida": "23:55"
   },
   "CNF-PMW-2027-08-27": {
    "preco": null,
-   "quando": "2026-12-06T18:40:32.591898+00:00"
+   "quando": "2026-12-15T07:18:02.211574+00:00"
   },
   "CNF-PMW-2027-09-02": {
-   "preco": null,
-   "quando": "2026-12-07T23:15:20.560410+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 487.0,
+   "quando": "2026-12-15T07:48:54.303483+00:00",
+   "saida": "23:55"
   },
   "CNF-PMW-2027-09-03": {
    "preco": null,
@@ -17163,7 +17043,7 @@
   },
   "CNF-PMW-2027-10-01": {
    "preco": null,
-   "quando": "2026-12-05T18:50:39.069104+00:00"
+   "quando": "2026-12-15T07:12:51.860675+00:00"
   },
   "CNF-PMW-2027-10-07": {
    "preco": null,
@@ -17565,25 +17445,21 @@
    "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
    "paradas": 2,
-   "preco": 999.0,
-   "quando": "2026-12-04T18:43:00.880441+00:00",
-   "saida": "05:25"
+   "preco": 1025.0,
+   "quando": "2026-12-15T07:13:32.175188+00:00",
+   "saida": "14:40"
   },
   "CNF-SCL-2027-05-21": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1057.0,
-   "quando": "2026-12-04T18:43:15.133006+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:13:35.702720+00:00"
   },
   "CNF-SCL-2027-05-22": {
-   "cia": "LATAM",
+   "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1057.0,
-   "quando": "2026-12-04T18:43:29.853874+00:00",
-   "saida": "05:30"
+   "paradas": 2,
+   "preco": 1030.0,
+   "quando": "2026-12-15T07:13:37.855895+00:00",
+   "saida": "19:15"
   },
   "CNF-SCL-2027-05-23": {
    "preco": null,
@@ -17631,14 +17507,14 @@
   },
   "CNF-SCL-2027-05-30": {
    "preco": null,
-   "quando": "2026-12-04T18:45:10.155425+00:00"
+   "quando": "2026-12-15T07:14:06.517337+00:00"
   },
   "CNF-SCL-2027-05-31": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1057.0,
-   "quando": "2026-12-04T18:45:26.582943+00:00",
+   "preco": 1085.0,
+   "quando": "2026-12-15T07:14:13.490211+00:00",
    "saida": "04:00"
   },
   "CNF-SCL-2027-06-01": {
@@ -17737,8 +17613,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1024.0,
-   "quando": "2026-12-04T18:49:53.950378+00:00",
+   "preco": 1052.0,
+   "quando": "2026-12-15T07:15:10.609522+00:00",
    "saida": "07:50"
   },
   "CNF-SCL-2027-06-16": {
@@ -17749,25 +17625,25 @@
    "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
    "paradas": 2,
-   "preco": 999.0,
-   "quando": "2026-12-04T18:50:27.818160+00:00",
+   "preco": 1025.0,
+   "quando": "2026-12-15T07:15:20.266798+00:00",
    "saida": "05:25"
   },
   "CNF-SCL-2027-06-18": {
    "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
    "paradas": 2,
-   "preco": 999.0,
-   "quando": "2026-12-04T18:50:39.278512+00:00",
+   "preco": 1025.0,
+   "quando": "2026-12-15T07:15:27.126945+00:00",
    "saida": "05:25"
   },
   "CNF-SCL-2027-06-19": {
-   "cia": "Gol + Aerolineas Argentinas",
+   "cia": "LATAM",
    "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 999.0,
-   "quando": "2026-12-04T18:50:52.674502+00:00",
-   "saida": "07:45"
+   "paradas": 0,
+   "preco": 1092.0,
+   "quando": "2026-12-15T07:15:29.935853+00:00",
+   "saida": "07:50"
   },
   "CNF-SCL-2027-06-20": {
    "cia": "LATAM",
@@ -17799,15 +17675,15 @@
   },
   "CNF-SCL-2027-06-24": {
    "preco": null,
-   "quando": "2026-12-05T18:30:36.311593+00:00"
+   "quando": "2026-12-15T07:19:50.918544+00:00"
   },
   "CNF-SCL-2027-06-25": {
-   "cia": "LATAM",
+   "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1162.0,
-   "quando": "2026-12-05T18:30:46.767202+00:00",
-   "saida": "05:40"
+   "paradas": 2,
+   "preco": 1140.0,
+   "quando": "2026-12-15T07:20:03.305085+00:00",
+   "saida": "05:25"
   },
   "CNF-SCL-2027-06-26": {
    "preco": null,
@@ -17822,24 +17698,24 @@
    "saida": "07:50"
   },
   "CNF-SCL-2027-06-28": {
-   "cia": "LATAM",
+   "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1079.0,
-   "quando": "2026-12-05T18:33:15.798876+00:00",
-   "saida": "07:50"
+   "paradas": 2,
+   "preco": 1025.0,
+   "quando": "2026-12-15T07:20:24.608747+00:00",
+   "saida": "14:40"
   },
   "CNF-SCL-2027-06-29": {
    "preco": null,
-   "quando": "2026-12-05T18:33:26.923781+00:00"
+   "quando": "2026-12-15T07:20:35.981084+00:00"
   },
   "CNF-SCL-2027-06-30": {
-   "cia": "LATAM",
+   "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1162.0,
-   "quando": "2026-12-05T18:33:32.191626+00:00",
-   "saida": "05:40"
+   "paradas": 2,
+   "preco": 1025.0,
+   "quando": "2026-12-15T07:20:40.320135+00:00",
+   "saida": "05:25"
   },
   "CNF-SCL-2027-07-01": {
    "preco": null,
@@ -17866,8 +17742,12 @@
    "quando": "2026-12-06T18:32:38.157473+00:00"
   },
   "CNF-SCL-2027-07-05": {
-   "preco": null,
-   "quando": "2026-12-05T18:34:30.515246+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 1248.0,
+   "quando": "2026-12-15T07:25:21.655590+00:00",
+   "saida": "07:50"
   },
   "CNF-SCL-2027-07-06": {
    "cia": "LATAM",
@@ -17881,8 +17761,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1232.0,
-   "quando": "2026-12-05T18:34:58.457562+00:00",
+   "preco": 1438.0,
+   "quando": "2026-12-15T07:25:43.785922+00:00",
    "saida": "07:50"
   },
   "CNF-SCL-2027-07-08": {
@@ -17901,16 +17781,16 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1232.0,
-   "quando": "2026-12-05T18:35:35.316406+00:00",
+   "preco": 1536.0,
+   "quando": "2026-12-15T07:26:12.687457+00:00",
    "saida": "07:50"
   },
   "CNF-SCL-2027-07-11": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1232.0,
-   "quando": "2026-12-05T18:35:51.632796+00:00",
+   "preco": 1536.0,
+   "quando": "2026-12-15T07:26:28.211691+00:00",
    "saida": "07:50"
   },
   "CNF-SCL-2027-07-12": {
@@ -17925,8 +17805,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1242.0,
-   "quando": "2026-12-05T18:36:21.025713+00:00",
+   "preco": 1423.0,
+   "quando": "2026-12-15T07:26:51.452583+00:00",
    "saida": "05:40"
   },
   "CNF-SCL-2027-07-14": {
@@ -17958,20 +17838,16 @@
    "saida": "07:50"
   },
   "CNF-SCL-2027-07-18": {
-   "cia": "LATAM",
+   "cia": "Gol + Aerolineas Argentinas",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1232.0,
-   "quando": "2026-12-05T18:37:24.265229+00:00",
-   "saida": "07:50"
+   "paradas": 2,
+   "preco": 1272.0,
+   "quando": "2026-12-15T07:27:48.717242+00:00",
+   "saida": "19:15"
   },
   "CNF-SCL-2027-07-19": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1454.0,
-   "quando": "2026-12-05T18:37:41.003712+00:00",
-   "saida": "14:45"
+   "preco": null,
+   "quando": "2026-12-15T07:27:59.377768+00:00"
   },
   "CNF-SCL-2027-07-20": {
    "cia": "LATAM",
@@ -17990,12 +17866,8 @@
    "saida": "08:00"
   },
   "CNF-SCL-2027-07-22": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1454.0,
-   "quando": "2026-12-05T18:38:24.991660+00:00",
-   "saida": "08:00"
+   "preco": null,
+   "quando": "2026-12-15T07:30:37.661674+00:00"
   },
   "CNF-SCL-2027-07-23": {
    "preco": null,
@@ -18458,20 +18330,16 @@
    "saida": "20:45"
   },
   "CNF-SDU-2027-01-14": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 551.0,
-   "quando": "2026-12-13T01:33:40.454886+00:00",
-   "saida": "18:25"
+   "preco": null,
+   "quando": "2026-12-15T07:09:47.525261+00:00"
   },
   "CNF-SDU-2027-01-15": {
-   "cia": "Azul",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 464.0,
-   "quando": "2026-12-13T01:30:17.941055+00:00",
-   "saida": "20:45"
+   "paradas": 1,
+   "preco": 563.0,
+   "quando": "2026-12-15T07:08:37.732464+00:00",
+   "saida": "14:05"
   },
   "CNF-SDU-2027-01-21": {
    "preco": null,
@@ -18479,19 +18347,15 @@
   },
   "CNF-SDU-2027-01-22": {
    "preco": null,
-   "quando": "2026-12-12T02:50:40.446616+00:00"
+   "quando": "2026-12-15T07:04:05.601051+00:00"
   },
   "CNF-SDU-2027-01-28": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 407.0,
-   "quando": "2026-12-07T23:39:32.375533+00:00",
-   "saida": "12:10"
+   "preco": null,
+   "quando": "2026-12-15T06:59:26.222166+00:00"
   },
   "CNF-SDU-2027-01-29": {
    "preco": null,
-   "quando": "2026-12-07T23:40:05.168632+00:00"
+   "quando": "2026-12-15T06:59:55.596506+00:00"
   },
   "CNF-SDU-2027-02-04": {
    "preco": null,
@@ -18902,8 +18766,12 @@
    "saida": "04:00"
   },
   "CNF-SDU-2027-09-02": {
-   "preco": null,
-   "quando": "2026-12-06T18:41:20.900737+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 571.0,
+   "quando": "2026-12-15T07:18:47.463941+00:00",
+   "saida": "11:45"
   },
   "CNF-SDU-2027-09-03": {
    "cia": "LATAM",
@@ -19046,8 +18914,12 @@
    "saida": "11:45"
   },
   "CNF-SSA-2027-01-07": {
-   "preco": null,
-   "quando": "2026-12-12T02:49:59.180627+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 774.0,
+   "quando": "2026-12-15T07:03:56.234756+00:00",
+   "saida": "06:10"
   },
   "CNF-SSA-2027-01-08": {
    "preco": null,
@@ -19074,16 +18946,16 @@
    "saida": "17:55"
   },
   "CNF-SSA-2027-01-22": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 611.0,
-   "quando": "2026-12-13T01:30:58.665207+00:00",
-   "saida": "16:05"
+   "paradas": 2,
+   "preco": 503.0,
+   "quando": "2026-12-15T07:09:05.269064+00:00",
+   "saida": "07:10"
   },
   "CNF-SSA-2027-01-28": {
    "preco": null,
-   "quando": "2026-12-07T23:39:45.545661+00:00"
+   "quando": "2026-12-15T06:59:39.736544+00:00"
   },
   "CNF-SSA-2027-01-29": {
    "cia": "LATAM",
@@ -19464,46 +19336,46 @@
   "CNF-SSA-2027-08-12": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 460.0,
-   "quando": "2026-12-06T18:23:20.683130+00:00",
-   "saida": "11:30"
+   "quando": "2026-12-15T07:16:23.339930+00:00",
+   "saida": "07:10"
   },
   "CNF-SSA-2027-08-13": {
    "preco": null,
-   "quando": "2026-12-07T23:14:15.102866+00:00"
+   "quando": "2026-12-15T07:48:32.021714+00:00"
   },
   "CNF-SSA-2027-08-19": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 460.0,
-   "quando": "2026-12-06T18:38:05.075384+00:00",
-   "saida": "10:50"
+   "quando": "2026-12-15T07:17:14.985146+00:00",
+   "saida": "08:35"
   },
   "CNF-SSA-2027-08-20": {
    "preco": null,
-   "quando": "2026-12-06T18:38:34.416842+00:00"
+   "quando": "2026-12-15T07:17:20.740801+00:00"
   },
   "CNF-SSA-2027-08-26": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 460.0,
-   "quando": "2026-12-06T18:40:05.172394+00:00",
+   "quando": "2026-12-15T07:17:40.916786+00:00",
    "saida": "10:50"
   },
   "CNF-SSA-2027-08-27": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 561.0,
-   "quando": "2026-12-07T23:15:12.922655+00:00",
-   "saida": "07:25"
+   "preco": 460.0,
+   "quando": "2026-12-15T07:48:47.355175+00:00",
+   "saida": "10:50"
   },
   "CNF-SSA-2027-09-02": {
    "preco": null,
-   "quando": "2026-12-06T18:41:35.659940+00:00"
+   "quando": "2026-12-15T07:19:00.245580+00:00"
   },
   "CNF-SSA-2027-09-03": {
    "preco": null,
@@ -19642,12 +19514,8 @@
    "quando": "2026-12-13T01:39:13.896954+00:00"
   },
   "CNF-VCP-2027-01-14": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 387.0,
-   "quando": "2026-12-13T01:33:36.124194+00:00",
-   "saida": "21:35"
+   "preco": null,
+   "quando": "2026-12-15T07:09:42.299432+00:00"
   },
   "CNF-VCP-2027-01-15": {
    "preco": null,
@@ -19674,12 +19542,8 @@
    "saida": "21:35"
   },
   "CNF-VCP-2027-01-29": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 403.0,
-   "quando": "2026-12-07T23:40:01.573551+00:00",
-   "saida": "21:35"
+   "preco": null,
+   "quando": "2026-12-15T06:59:50.819537+00:00"
   },
   "CNF-VCP-2027-02-04": {
    "cia": "Azul",
@@ -20078,12 +19942,8 @@
    "saida": "14:40"
   },
   "CNF-VCP-2027-08-13": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 350.0,
-   "quando": "2026-12-06T18:23:36.184694+00:00",
-   "saida": "14:25"
+   "preco": null,
+   "quando": "2026-12-15T07:16:26.726698+00:00"
   },
   "CNF-VCP-2027-08-19": {
    "cia": "Gol",
@@ -20102,16 +19962,16 @@
    "saida": "14:25"
   },
   "CNF-VCP-2027-08-26": {
-   "preco": null,
-   "quando": "2026-12-06T18:39:45.321277+00:00"
-  },
-  "CNF-VCP-2027-08-27": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 350.0,
-   "quando": "2026-12-06T18:40:12.048153+00:00",
-   "saida": "05:25"
+   "quando": "2026-12-15T07:17:35.034382+00:00",
+   "saida": "14:40"
+  },
+  "CNF-VCP-2027-08-27": {
+   "preco": null,
+   "quando": "2026-12-15T07:17:46.581166+00:00"
   },
   "CNF-VCP-2027-09-02": {
    "preco": null,
@@ -20121,8 +19981,8 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 581.0,
-   "quando": "2026-12-07T23:15:27.780759+00:00",
+   "preco": 520.0,
+   "quando": "2026-12-15T07:49:01.253064+00:00",
    "saida": "11:45"
   },
   "CNF-VCP-2027-09-09": {
@@ -20258,12 +20118,8 @@
    "quando": "2026-12-14T01:22:44.382359+00:00"
   },
   "CNF-VIX-2027-01-14": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 627.0,
-   "quando": "2026-12-11T02:56:32.637527+00:00",
-   "saida": "15:05"
+   "preco": null,
+   "quando": "2026-12-15T07:03:20.808195+00:00"
   },
   "CNF-VIX-2027-01-15": {
    "cia": "Gol",
@@ -20274,12 +20130,8 @@
    "saida": "07:10"
   },
   "CNF-VIX-2027-01-21": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 625.0,
-   "quando": "2026-12-07T23:37:00.490016+00:00",
-   "saida": "18:15"
+   "preco": null,
+   "quando": "2026-12-15T06:59:15.584556+00:00"
   },
   "CNF-VIX-2027-01-22": {
    "cia": "Gol",
@@ -20291,15 +20143,15 @@
   },
   "CNF-VIX-2027-01-28": {
    "preco": null,
-   "quando": "2026-12-07T23:39:34.463023+00:00"
+   "quando": "2026-12-15T06:59:28.178988+00:00"
   },
   "CNF-VIX-2027-01-29": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 625.0,
-   "quando": "2026-12-07T23:40:08.173381+00:00",
-   "saida": "11:00"
+   "quando": "2026-12-15T06:59:57.720379+00:00",
+   "saida": "07:10"
   },
   "CNF-VIX-2027-02-04": {
    "cia": "LATAM",
@@ -20598,12 +20450,8 @@
    "quando": "2026-12-13T01:58:26.984343+00:00"
   },
   "CNF-VIX-2027-06-25": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 394.0,
-   "quando": "2026-12-05T18:41:47.762196+00:00",
-   "saida": "11:45"
+   "preco": null,
+   "quando": "2026-12-15T07:12:23.850810+00:00"
   },
   "CNF-VIX-2027-07-01": {
    "cia": "Gol",
@@ -20690,8 +20538,8 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 395.0,
-   "quando": "2026-12-06T18:23:12.118505+00:00",
-   "saida": "05:25"
+   "quando": "2026-12-15T07:16:20.882484+00:00",
+   "saida": "06:15"
   },
   "CNF-VIX-2027-08-13": {
    "cia": "Gol",
@@ -20702,12 +20550,8 @@
    "saida": "11:45"
   },
   "CNF-VIX-2027-08-19": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 395.0,
-   "quando": "2026-12-06T18:37:55.366618+00:00",
-   "saida": "05:25"
+   "preco": null,
+   "quando": "2026-12-15T07:17:10.474197+00:00"
   },
   "CNF-VIX-2027-08-20": {
    "preco": null,
@@ -20722,8 +20566,8 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 395.0,
-   "quando": "2026-12-06T18:40:21.062534+00:00",
-   "saida": "11:45"
+   "quando": "2026-12-15T07:17:53.030145+00:00",
+   "saida": "05:25"
   },
   "CNF-VIX-2027-09-02": {
    "preco": null,
@@ -20733,8 +20577,8 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 628.0,
-   "quando": "2026-12-07T23:15:36.987120+00:00",
+   "preco": 627.0,
+   "quando": "2026-12-15T07:49:08.285262+00:00",
    "saida": "11:45"
   },
   "CNF-VIX-2027-09-09": {
@@ -20858,16 +20702,20 @@
    "quando": "2026-12-13T01:39:35.719019+00:00"
   },
   "CWB-CNF-2027-01-11": {
-   "preco": null,
-   "quando": "2026-12-13T01:39:50.730138+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 718.0,
+   "quando": "2026-12-15T07:11:26.944850+00:00",
+   "saida": "17:20"
   },
   "CWB-CNF-2027-01-17": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 474.0,
-   "quando": "2026-12-12T02:48:32.261807+00:00",
-   "saida": "10:40"
+   "paradas": 1,
+   "preco": 473.0,
+   "quando": "2026-12-15T07:03:36.657142+00:00",
+   "saida": "06:20"
   },
   "CWB-CNF-2027-01-18": {
    "cia": "Gol",
@@ -20885,21 +20733,17 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 472.0,
-   "quando": "2026-12-10T00:22:11.165773+00:00",
+   "preco": 473.0,
+   "quando": "2026-12-15T07:03:09.924867+00:00",
    "saida": "19:35"
   },
   "CWB-CNF-2027-01-31": {
    "preco": null,
-   "quando": "2026-12-07T23:40:37.458693+00:00"
+   "quando": "2026-12-15T07:02:24.004852+00:00"
   },
   "CWB-CNF-2027-02-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 432.0,
-   "quando": "2026-12-07T23:41:05.201772+00:00",
-   "saida": "17:40"
+   "preco": null,
+   "quando": "2026-12-15T07:02:48.694827+00:00"
   },
   "CWB-CNF-2027-02-09": {
    "cia": "Gol",
@@ -21267,7 +21111,7 @@
   },
   "CWB-CNF-2027-08-02": {
    "preco": null,
-   "quando": "2026-12-06T18:20:38.725965+00:00"
+   "quando": "2026-12-15T07:15:52.986837+00:00"
   },
   "CWB-CNF-2027-08-08": {
    "preco": null,
@@ -21278,16 +21122,16 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 324.0,
-   "quando": "2026-12-06T18:22:38.458951+00:00",
-   "saida": "10:50"
+   "quando": "2026-12-15T07:16:13.894577+00:00",
+   "saida": "12:55"
   },
   "CWB-CNF-2027-08-15": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 399.0,
-   "quando": "2026-12-07T23:15:02.300854+00:00",
-   "saida": "05:25"
+   "preco": 324.0,
+   "quando": "2026-12-15T07:48:37.996013+00:00",
+   "saida": "04:50"
   },
   "CWB-CNF-2027-08-16": {
    "cia": "Gol",
@@ -21314,12 +21158,8 @@
    "saida": "12:55"
   },
   "CWB-CNF-2027-08-29": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 399.0,
-   "quando": "2026-12-07T23:16:52.540947+00:00",
-   "saida": "05:25"
+   "preco": null,
+   "quando": "2026-12-15T07:50:08.805943+00:00"
   },
   "CWB-CNF-2027-08-30": {
    "cia": "Gol",
@@ -21570,8 +21410,12 @@
    "saida": "02:05"
   },
   "EZE-CNF-2027-04-20": {
-   "preco": null,
-   "quando": "2026-12-05T18:29:46.124928+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:19:13.843238+00:00",
+   "saida": "02:05"
   },
   "EZE-CNF-2027-04-21": {
    "cia": "LATAM",
@@ -21611,7 +21455,7 @@
   },
   "EZE-CNF-2027-04-26": {
    "preco": null,
-   "quando": "2026-12-03T12:22:06.542230+00:00"
+   "quando": "2026-12-15T07:12:12.763244+00:00"
   },
   "EZE-CNF-2027-04-27": {
    "cia": "LATAM",
@@ -21773,8 +21617,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1786.0,
-   "quando": "2026-12-05T18:29:40.710918+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:19:09.534567+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-05-19": {
@@ -21789,16 +21633,16 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1780.0,
-   "quando": "2026-12-04T18:42:54.799090+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:13:29.168004+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-05-21": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1786.0,
-   "quando": "2026-12-05T18:38:39.261293+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:32:49.320594+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-05-22": {
@@ -21837,8 +21681,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1780.0,
-   "quando": "2026-12-04T18:44:29.557553+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:13:50.231801+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-05-28": {
@@ -21913,8 +21757,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1780.0,
-   "quando": "2026-12-04T18:46:46.607925+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:14:39.360096+00:00",
    "saida": "17:00"
   },
   "EZE-CNF-2027-06-08": {
@@ -21966,12 +21810,8 @@
    "saida": "02:05"
   },
   "EZE-CNF-2027-06-14": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2170.0,
-   "quando": "2026-12-04T18:49:38.860985+00:00",
-   "saida": "02:05"
+   "preco": null,
+   "quando": "2026-12-15T07:15:06.308773+00:00"
   },
   "EZE-CNF-2027-06-15": {
    "cia": "LATAM",
@@ -21998,28 +21838,20 @@
    "saida": "02:05"
   },
   "EZE-CNF-2027-06-18": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2064.0,
-   "quando": "2026-12-04T18:50:35.858360+00:00",
-   "saida": "02:05"
+   "preco": null,
+   "quando": "2026-12-15T07:15:24.628519+00:00"
   },
   "EZE-CNF-2027-06-19": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1939.0,
-   "quando": "2026-12-05T18:39:01.875526+00:00",
+   "preco": 1965.0,
+   "quando": "2026-12-15T07:33:04.271055+00:00",
    "saida": "14:45"
   },
   "EZE-CNF-2027-06-20": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:29:48.540139+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:19:15.424955+00:00"
   },
   "EZE-CNF-2027-06-21": {
    "cia": "LATAM",
@@ -22030,24 +21862,32 @@
    "saida": "17:00"
   },
   "EZE-CNF-2027-06-22": {
+   "preco": null,
+   "quando": "2026-12-15T07:19:34.055446+00:00"
+  },
+  "EZE-CNF-2027-06-23": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:30:11.875786+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:33:13.325463+00:00",
    "saida": "02:05"
   },
-  "EZE-CNF-2027-06-23": {
-   "preco": null,
-   "quando": "2026-12-05T18:39:14.072123+00:00"
-  },
   "EZE-CNF-2027-06-24": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:31.333217+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:19:46.085173+00:00",
+   "saida": "02:05"
   },
   "EZE-CNF-2027-06-25": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:41.965259+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 2208.0,
+   "quando": "2026-12-15T07:19:58.340363+00:00",
+   "saida": "02:05"
   },
   "EZE-CNF-2027-06-26": {
    "cia": "Gol",
@@ -22061,9 +21901,9 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2180.0,
-   "quando": "2026-12-05T18:39:16.386925+00:00",
-   "saida": "02:05"
+   "preco": 2383.0,
+   "quando": "2026-12-15T07:33:16.448981+00:00",
+   "saida": "12:15"
   },
   "EZE-CNF-2027-06-28": {
    "preco": null,
@@ -22073,8 +21913,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:33:24.542610+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:20:34.539521+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-06-30": {
@@ -22089,24 +21929,20 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:33:41.999460+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:20:49.843535+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-07-02": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:33:53.267373+00:00",
-   "saida": "02:05"
+   "preco": null,
+   "quando": "2026-12-15T07:20:53.572573+00:00"
   },
   "EZE-CNF-2027-07-03": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1868.0,
-   "quando": "2026-12-05T18:39:32.777394+00:00",
+   "preco": 1893.0,
+   "quando": "2026-12-15T07:35:32.550517+00:00",
    "saida": "14:45"
   },
   "EZE-CNF-2027-07-04": {
@@ -22127,58 +21963,50 @@
   },
   "EZE-CNF-2027-07-06": {
    "preco": null,
-   "quando": "2026-12-05T18:34:41.148218+00:00"
+   "quando": "2026-12-15T07:25:30.441290+00:00"
   },
   "EZE-CNF-2027-07-07": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:34:52.365427+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:25:39.152590+00:00"
   },
   "EZE-CNF-2027-07-08": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:35:04.253299+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:25:49.072624+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-07-09": {
    "preco": null,
-   "quando": "2026-12-05T18:35:20.349569+00:00"
+   "quando": "2026-12-15T07:25:59.852687+00:00"
   },
   "EZE-CNF-2027-07-10": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1868.0,
-   "quando": "2026-12-05T18:39:45.491612+00:00",
+   "preco": 1893.0,
+   "quando": "2026-12-15T07:35:42.148774+00:00",
    "saida": "14:45"
   },
   "EZE-CNF-2027-07-11": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:35:45.401990+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:26:22.924212+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-07-12": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2351.0,
-   "quando": "2026-12-05T18:36:00.799921+00:00",
-   "saida": "12:15"
+   "preco": null,
+   "quando": "2026-12-15T07:26:34.660598+00:00"
   },
   "EZE-CNF-2027-07-13": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2101.0,
-   "quando": "2026-12-05T18:36:15.646600+00:00",
+   "preco": 2208.0,
+   "quando": "2026-12-15T07:26:45.543563+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-07-14": {
@@ -22190,12 +22018,8 @@
    "saida": "02:05"
   },
   "EZE-CNF-2027-07-15": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2055.0,
-   "quando": "2026-12-05T18:36:43.777961+00:00",
-   "saida": "02:05"
+   "preco": null,
+   "quando": "2026-12-15T07:27:12.694687+00:00"
   },
   "EZE-CNF-2027-07-16": {
    "cia": "LATAM",
@@ -22206,8 +22030,12 @@
    "saida": "12:15"
   },
   "EZE-CNF-2027-07-17": {
-   "preco": null,
-   "quando": "2026-12-05T18:37:05.894581+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 2126.0,
+   "quando": "2026-12-15T07:27:34.467268+00:00",
+   "saida": "14:45"
   },
   "EZE-CNF-2027-07-18": {
    "cia": "LATAM",
@@ -22229,16 +22057,16 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:37:50.524127+00:00",
+   "preco": 2098.0,
+   "quando": "2026-12-15T07:28:08.971052+00:00",
    "saida": "17:00"
   },
   "EZE-CNF-2027-07-21": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 2071.0,
-   "quando": "2026-12-05T18:38:04.715158+00:00",
+   "preco": 2344.0,
+   "quando": "2026-12-15T07:30:21.103991+00:00",
    "saida": "02:05"
   },
   "EZE-CNF-2027-07-22": {
@@ -22794,32 +22622,40 @@
    "quando": "2026-12-11T03:11:05.571509+00:00"
   },
   "FLN-CNF-2027-01-10": {
+   "preco": null,
+   "quando": "2026-12-15T07:03:48.092619+00:00"
+  },
+  "FLN-CNF-2027-01-11": {
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 735.0,
+   "quando": "2026-12-15T07:11:30.471840+00:00",
+   "saida": "20:10"
+  },
+  "FLN-CNF-2027-01-17": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 734.0,
-   "quando": "2026-12-12T02:49:04.399431+00:00",
-   "saida": "06:45"
-  },
-  "FLN-CNF-2027-01-11": {
-   "preco": null,
-   "quando": "2026-12-13T01:39:54.421161+00:00"
-  },
-  "FLN-CNF-2027-01-17": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:18.158586+00:00"
+   "preco": 545.0,
+   "quando": "2026-12-15T07:10:12.254854+00:00",
+   "saida": "06:10"
   },
   "FLN-CNF-2027-01-18": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:36.063140+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 473.0,
+   "quando": "2026-12-15T07:10:28.605202+00:00",
+   "saida": "05:30"
   },
   "FLN-CNF-2027-01-24": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 432.0,
-   "quando": "2026-12-12T02:51:13.751648+00:00",
-   "saida": "05:55"
+   "preco": 473.0,
+   "quando": "2026-12-15T07:04:09.051677+00:00",
+   "saida": "18:50"
   },
   "FLN-CNF-2027-01-25": {
    "cia": "Gol",
@@ -22835,7 +22671,7 @@
   },
   "FLN-CNF-2027-02-01": {
    "preco": null,
-   "quando": "2026-12-07T23:41:09.505372+00:00"
+   "quando": "2026-12-15T07:02:52.846112+00:00"
   },
   "FLN-CNF-2027-02-09": {
    "cia": "Gol",
@@ -23220,10 +23056,10 @@
   "FLN-CNF-2027-08-08": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 332.0,
-   "quando": "2026-12-06T18:22:07.340968+00:00",
-   "saida": "06:55"
+   "quando": "2026-12-15T07:16:07.950953+00:00",
+   "saida": "05:50"
   },
   "FLN-CNF-2027-08-09": {
    "preco": null,
@@ -23246,12 +23082,16 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 332.0,
-   "quando": "2026-12-06T18:39:33.216019+00:00",
+   "quando": "2026-12-15T07:17:33.513141+00:00",
    "saida": "04:35"
   },
   "FLN-CNF-2027-08-29": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:47.127917+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 332.0,
+   "quando": "2026-12-15T07:18:14.547473+00:00",
+   "saida": "04:35"
   },
   "FLN-CNF-2027-08-30": {
    "cia": "Gol",
@@ -23398,12 +23238,16 @@
    "quando": "2026-12-12T02:48:17.524931+00:00"
   },
   "GIG-CNF-2027-01-17": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:43.448569+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 537.0,
+   "quando": "2026-12-15T07:10:38.657049+00:00",
+   "saida": "21:15"
   },
   "GIG-CNF-2027-01-18": {
    "preco": null,
-   "quando": "2026-12-13T01:36:29.404246+00:00"
+   "quando": "2026-12-15T07:10:21.678500+00:00"
   },
   "GIG-CNF-2027-01-24": {
    "preco": null,
@@ -23414,16 +23258,12 @@
    "quando": "2026-12-14T01:27:04.672658+00:00"
   },
   "GIG-CNF-2027-01-31": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 537.0,
-   "quando": "2026-12-10T00:28:43.164165+00:00",
-   "saida": "15:30"
+   "preco": null,
+   "quando": "2026-12-15T07:03:14.059782+00:00"
   },
   "GIG-CNF-2027-02-01": {
    "preco": null,
-   "quando": "2026-12-07T23:40:59.014460+00:00"
+   "quando": "2026-12-15T07:02:43.872886+00:00"
   },
   "GIG-CNF-2027-02-09": {
    "cia": "Gol",
@@ -23726,8 +23566,12 @@
    "saida": "21:35"
   },
   "GIG-CNF-2027-07-04": {
-   "preco": null,
-   "quando": "2026-12-06T18:35:45.921779+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 349.0,
+   "quando": "2026-12-15T07:16:38.558713+00:00",
+   "saida": "21:25"
   },
   "GIG-CNF-2027-07-05": {
    "preco": null,
@@ -23802,7 +23646,7 @@
    "moeda_original": "BRL",
    "paradas": 0,
    "preco": 349.0,
-   "quando": "2026-12-06T18:22:28.027614+00:00",
+   "quando": "2026-12-15T07:16:10.980771+00:00",
    "saida": "06:00"
   },
   "GIG-CNF-2027-08-15": {
@@ -23826,28 +23670,16 @@
    "quando": "2026-12-14T02:01:42.154322+00:00"
   },
   "GIG-CNF-2027-08-23": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 349.0,
-   "quando": "2026-12-07T23:15:05.344858+00:00",
-   "saida": "15:25"
+   "preco": null,
+   "quando": "2026-12-15T07:48:40.096076+00:00"
   },
   "GIG-CNF-2027-08-29": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 349.0,
-   "quando": "2026-12-07T23:15:16.189995+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:48:48.733554+00:00"
   },
   "GIG-CNF-2027-08-30": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 349.0,
-   "quando": "2026-12-06T18:40:58.247727+00:00",
-   "saida": "06:00"
+   "preco": null,
+   "quando": "2026-12-15T07:18:25.095239+00:00"
   },
   "GIG-CNF-2027-09-07": {
    "preco": null,
@@ -23986,8 +23818,12 @@
    "quando": "2026-12-11T02:55:00.499770+00:00"
   },
   "GRU-CNF-2027-01-10": {
-   "preco": null,
-   "quando": "2026-12-13T01:39:28.108864+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 431.0,
+   "quando": "2026-12-15T07:11:10.620134+00:00",
+   "saida": "22:10"
   },
   "GRU-CNF-2027-01-11": {
    "cia": "Azul",
@@ -23999,11 +23835,11 @@
   },
   "GRU-CNF-2027-01-17": {
    "preco": null,
-   "quando": "2026-12-13T01:36:11.345935+00:00"
+   "quando": "2026-12-15T07:10:04.848968+00:00"
   },
   "GRU-CNF-2027-01-18": {
    "preco": null,
-   "quando": "2026-12-13T01:36:26.717875+00:00"
+   "quando": "2026-12-15T07:10:19.045092+00:00"
   },
   "GRU-CNF-2027-01-24": {
    "preco": null,
@@ -24027,7 +23863,7 @@
   },
   "GRU-CNF-2027-02-01": {
    "preco": null,
-   "quando": "2026-12-07T23:40:53.667814+00:00"
+   "quando": "2026-12-15T07:02:38.141223+00:00"
   },
   "GRU-CNF-2027-02-09": {
    "cia": "Gol",
@@ -24322,8 +24158,12 @@
    "quando": "2026-12-13T01:41:40.326839+00:00"
   },
   "GRU-CNF-2027-06-20": {
-   "preco": null,
-   "quando": "2026-12-06T18:20:02.467396+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 211.0,
+   "quando": "2026-12-15T07:15:40.555428+00:00",
+   "saida": "10:30"
   },
   "GRU-CNF-2027-06-21": {
    "preco": null,
@@ -24375,7 +24215,7 @@
   },
   "GRU-CNF-2027-07-18": {
    "preco": null,
-   "quando": "2026-12-06T18:35:41.830318+00:00"
+   "quando": "2026-12-15T07:16:35.690327+00:00"
   },
   "GRU-CNF-2027-07-19": {
    "cia": "Gol",
@@ -24450,20 +24290,16 @@
    "saida": "17:15"
   },
   "GRU-CNF-2027-08-30": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 292.0,
-   "quando": "2026-12-07T23:17:02.096631+00:00",
-   "saida": "17:15"
+   "preco": 211.0,
+   "quando": "2026-12-15T07:50:15.830865+00:00",
+   "saida": "17:20"
   },
   "GRU-CNF-2027-09-07": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 789.0,
-   "quando": "2026-12-07T23:17:17.423739+00:00",
-   "saida": "06:50"
+   "preco": null,
+   "quando": "2026-12-15T07:50:25.125096+00:00"
   },
   "GRU-CNF-2027-09-08": {
    "preco": null,
@@ -24595,11 +24431,11 @@
   },
   "IGU-CNF-2027-01-10": {
    "preco": null,
-   "quando": "2026-12-13T01:39:37.934282+00:00"
+   "quando": "2026-12-15T07:11:17.686269+00:00"
   },
   "IGU-CNF-2027-01-11": {
    "preco": null,
-   "quando": "2026-12-13T01:39:52.259628+00:00"
+   "quando": "2026-12-15T07:11:28.549900+00:00"
   },
   "IGU-CNF-2027-01-17": {
    "preco": null,
@@ -24607,14 +24443,14 @@
   },
   "IGU-CNF-2027-01-18": {
    "preco": null,
-   "quando": "2026-12-13T01:36:34.432942+00:00"
+   "quando": "2026-12-15T07:10:25.395493+00:00"
   },
   "IGU-CNF-2027-01-24": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1038.0,
-   "quando": "2026-12-13T01:31:00.682260+00:00",
+   "preco": 1135.0,
+   "quando": "2026-12-15T07:09:07.694999+00:00",
    "saida": "05:00"
   },
   "IGU-CNF-2027-01-25": {
@@ -24634,12 +24470,8 @@
    "saida": "09:00"
   },
   "IGU-CNF-2027-02-01": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 711.0,
-   "quando": "2026-12-07T23:41:08.258757+00:00",
-   "saida": "20:10"
+   "preco": null,
+   "quando": "2026-12-15T07:02:50.341867+00:00"
   },
   "IGU-CNF-2027-02-09": {
    "cia": "LATAM",
@@ -25074,12 +24906,16 @@
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 776.0,
-   "quando": "2026-12-06T18:40:45.292444+00:00",
+   "quando": "2026-12-15T07:18:12.507434+00:00",
    "saida": "04:10"
   },
   "IGU-CNF-2027-08-30": {
-   "preco": null,
-   "quando": "2026-12-06T18:41:04.995068+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 776.0,
+   "quando": "2026-12-15T07:18:32.027386+00:00",
+   "saida": "18:10"
   },
   "IGU-CNF-2027-09-07": {
    "preco": null,
@@ -25215,7 +25051,7 @@
   },
   "NVT-CNF-2027-01-10": {
    "preco": null,
-   "quando": "2026-12-13T01:39:40.157141+00:00"
+   "quando": "2026-12-15T07:11:19.436065+00:00"
   },
   "NVT-CNF-2027-01-11": {
    "cia": "LATAM",
@@ -25227,19 +25063,19 @@
   },
   "NVT-CNF-2027-01-17": {
    "preco": null,
-   "quando": "2026-12-13T01:36:19.979243+00:00"
+   "quando": "2026-12-15T07:10:13.871245+00:00"
   },
   "NVT-CNF-2027-01-18": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:38.475506+00:00"
-  },
-  "NVT-CNF-2027-01-24": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 1,
+   "paradas": 2,
    "preco": 433.0,
-   "quando": "2026-12-13T01:31:04.153754+00:00",
-   "saida": "05:45"
+   "quando": "2026-12-15T07:10:31.134230+00:00",
+   "saida": "13:35"
+  },
+  "NVT-CNF-2027-01-24": {
+   "preco": null,
+   "quando": "2026-12-15T07:09:09.932515+00:00"
   },
   "NVT-CNF-2027-01-25": {
    "preco": null,
@@ -25249,9 +25085,9 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 516.0,
-   "quando": "2026-12-07T23:40:44.395323+00:00",
-   "saida": "11:45"
+   "preco": 524.0,
+   "quando": "2026-12-15T07:02:29.983237+00:00",
+   "saida": "15:50"
   },
   "NVT-CNF-2027-02-01": {
    "preco": null,
@@ -25554,12 +25390,8 @@
    "quando": "2026-12-13T01:58:17.111901+00:00"
   },
   "NVT-CNF-2027-06-27": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 453.0,
-   "quando": "2026-12-07T23:15:53.434280+00:00",
-   "saida": "05:30"
+   "preco": null,
+   "quando": "2026-12-15T07:49:21.165314+00:00"
   },
   "NVT-CNF-2027-06-28": {
    "cia": "LATAM",
@@ -25578,8 +25410,12 @@
    "saida": "05:15"
   },
   "NVT-CNF-2027-07-05": {
-   "preco": null,
-   "quando": "2026-12-07T23:15:55.502863+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 477.0,
+   "quando": "2026-12-15T07:49:24.329914+00:00",
+   "saida": "05:15"
   },
   "NVT-CNF-2027-07-11": {
    "cia": "Gol",
@@ -25609,29 +25445,29 @@
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 538.0,
-   "quando": "2026-12-07T23:16:02.216036+00:00",
-   "saida": "05:40"
+   "preco": 477.0,
+   "quando": "2026-12-15T07:49:29.871093+00:00",
+   "saida": "05:15"
   },
   "NVT-CNF-2027-07-25": {
    "preco": null,
    "quando": "2026-12-13T02:22:17.394061+00:00"
   },
   "NVT-CNF-2027-07-26": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 477.0,
-   "quando": "2026-12-07T23:16:08.501131+00:00",
-   "saida": "07:50"
+   "preco": null,
+   "quando": "2026-12-15T07:49:33.962476+00:00"
   },
   "NVT-CNF-2027-08-01": {
    "preco": null,
-   "quando": "2026-12-06T18:20:14.092523+00:00"
+   "quando": "2026-12-15T07:15:44.095446+00:00"
   },
   "NVT-CNF-2027-08-02": {
-   "preco": null,
-   "quando": "2026-12-07T23:16:16.236582+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 460.0,
+   "quando": "2026-12-15T07:49:40.793059+00:00",
+   "saida": "15:15"
   },
   "NVT-CNF-2027-08-08": {
    "preco": null,
@@ -25654,28 +25490,32 @@
    "saida": "05:15"
   },
   "NVT-CNF-2027-08-16": {
-   "preco": null,
-   "quando": "2026-12-07T23:16:24.490219+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 326.0,
+   "quando": "2026-12-15T07:49:47.525640+00:00",
+   "saida": "05:15"
   },
   "NVT-CNF-2027-08-22": {
    "preco": null,
    "quando": "2026-12-14T02:01:54.761582+00:00"
   },
   "NVT-CNF-2027-08-23": {
-   "preco": null,
-   "quando": "2026-12-07T23:16:29.020153+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 326.0,
+   "quando": "2026-12-15T07:49:52.161206+00:00",
+   "saida": "05:15"
   },
   "NVT-CNF-2027-08-29": {
    "preco": null,
    "quando": "2026-12-06T18:40:49.134141+00:00"
   },
   "NVT-CNF-2027-08-30": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 346.0,
-   "quando": "2026-12-07T23:17:07.903488+00:00",
-   "saida": "17:15"
+   "preco": null,
+   "quando": "2026-12-15T07:50:18.403128+00:00"
   },
   "NVT-CNF-2027-09-07": {
    "cia": "Gol",
@@ -25814,12 +25654,8 @@
    "quando": "2026-12-11T02:55:14.291723+00:00"
   },
   "OPS-CNF-2026-12-24": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1321.0,
-   "quando": "2026-12-12T02:48:49.571592+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:03:46.653749+00:00"
   },
   "OPS-CNF-2026-12-25": {
    "cia": "LATAM",
@@ -25842,8 +25678,12 @@
    "quando": "2026-12-13T01:39:56.759823+00:00"
   },
   "PMW-CNF-2027-01-17": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:24.329907+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 600.0,
+   "quando": "2026-12-15T07:10:17.359039+00:00",
+   "saida": "05:20"
   },
   "PMW-CNF-2027-01-18": {
    "cia": "Azul",
@@ -25874,12 +25714,8 @@
    "saida": "05:20"
   },
   "PMW-CNF-2027-02-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 611.0,
-   "quando": "2026-12-07T23:41:20.364671+00:00",
-   "saida": "15:15"
+   "preco": null,
+   "quando": "2026-12-15T07:03:00.712412+00:00"
   },
   "PMW-CNF-2027-02-09": {
    "preco": null,
@@ -26170,8 +26006,12 @@
    "quando": "2026-12-14T01:31:31.557897+00:00"
   },
   "PMW-CNF-2027-07-05": {
-   "preco": null,
-   "quando": "2026-12-05T18:44:57.451261+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 851.0,
+   "quando": "2026-12-15T07:12:27.275884+00:00",
+   "saida": "06:25"
   },
   "PMW-CNF-2027-07-11": {
    "cia": "Gol",
@@ -26207,7 +26047,7 @@
   },
   "PMW-CNF-2027-07-25": {
    "preco": null,
-   "quando": "2026-12-06T18:35:49.859585+00:00"
+   "quando": "2026-12-15T07:16:40.688992+00:00"
   },
   "PMW-CNF-2027-07-26": {
    "cia": "Gol",
@@ -26234,12 +26074,16 @@
    "quando": "2026-12-14T01:57:18.363969+00:00"
   },
   "PMW-CNF-2027-08-09": {
-   "preco": null,
-   "quando": "2026-12-06T18:22:54.550035+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 501.0,
+   "quando": "2026-12-15T07:16:18.243785+00:00",
+   "saida": "03:15"
   },
   "PMW-CNF-2027-08-15": {
    "preco": null,
-   "quando": "2026-12-06T18:37:11.807211+00:00"
+   "quando": "2026-12-15T07:17:03.369177+00:00"
   },
   "PMW-CNF-2027-08-16": {
    "preco": null,
@@ -26262,12 +26106,20 @@
    "saida": "03:15"
   },
   "PMW-CNF-2027-08-29": {
-   "preco": null,
-   "quando": "2026-12-07T23:16:59.061145+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 501.0,
+   "quando": "2026-12-15T07:50:12.817992+00:00",
+   "saida": "03:15"
   },
   "PMW-CNF-2027-08-30": {
-   "preco": null,
-   "quando": "2026-12-06T18:41:15.247836+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 501.0,
+   "quando": "2026-12-15T07:18:40.128867+00:00",
+   "saida": "03:15"
   },
   "PMW-CNF-2027-09-07": {
    "preco": null,
@@ -26302,8 +26154,12 @@
    "quando": "2026-12-07T23:36:48.842112+00:00"
   },
   "PMW-CNF-2027-10-03": {
-   "preco": null,
-   "quando": "2026-12-07T23:14:59.415343+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 501.0,
+   "quando": "2026-12-15T07:48:34.500116+00:00",
+   "saida": "03:15"
   },
   "PMW-CNF-2027-10-04": {
    "preco": null,
@@ -26426,12 +26282,8 @@
    "saida": "00:10"
   },
   "SCL-CNF-2027-04-16": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1138.0,
-   "quando": "2026-12-03T12:10:51.179511+00:00",
-   "saida": "13:40"
+   "preco": null,
+   "quando": "2026-12-15T07:12:08.274948+00:00"
   },
   "SCL-CNF-2027-04-17": {
    "cia": "LATAM",
@@ -26461,8 +26313,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1140.0,
-   "quando": "2026-12-04T18:48:21.949588+00:00",
+   "preco": 1157.0,
+   "quando": "2026-12-15T07:14:58.069789+00:00",
    "saida": "00:10"
   },
   "SCL-CNF-2027-04-21": {
@@ -26509,9 +26361,9 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1140.0,
-   "quando": "2026-12-04T18:41:51.925070+00:00",
-   "saida": "06:35"
+   "preco": 1232.0,
+   "quando": "2026-12-15T07:13:14.558211+00:00",
+   "saida": "16:00"
   },
   "SCL-CNF-2027-04-28": {
    "cia": "LATAM",
@@ -26526,12 +26378,8 @@
    "quando": "2026-12-12T03:28:11.108894+00:00"
   },
   "SCL-CNF-2027-04-30": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1139.0,
-   "quando": "2026-12-04T18:41:54.198780+00:00",
-   "saida": "13:40"
+   "preco": null,
+   "quando": "2026-12-15T07:13:17.245800+00:00"
   },
   "SCL-CNF-2027-05-01": {
    "cia": "LATAM",
@@ -26722,8 +26570,12 @@
    "saida": "00:10"
   },
   "SCL-CNF-2027-05-27": {
-   "preco": null,
-   "quando": "2026-12-04T18:44:31.136204+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 1157.0,
+   "quando": "2026-12-15T07:13:52.152459+00:00",
+   "saida": "00:10"
   },
   "SCL-CNF-2027-05-28": {
    "preco": null,
@@ -26733,8 +26585,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1140.0,
-   "quando": "2026-12-04T18:44:56.275899+00:00",
+   "preco": 1157.0,
+   "quando": "2026-12-15T07:14:01.698908+00:00",
    "saida": "00:10"
   },
   "SCL-CNF-2027-05-30": {
@@ -26813,8 +26665,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1140.0,
-   "quando": "2026-12-04T18:47:18.355158+00:00",
+   "preco": 1157.0,
+   "quando": "2026-12-15T07:14:46.021958+00:00",
    "saida": "00:10"
   },
   "SCL-CNF-2027-06-10": {
@@ -26834,12 +26686,8 @@
    "saida": "13:15"
   },
   "SCL-CNF-2027-06-12": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1139.0,
-   "quando": "2026-12-05T18:38:45.500155+00:00",
-   "saida": "00:10"
+   "preco": null,
+   "quando": "2026-12-15T07:32:52.307070+00:00"
   },
   "SCL-CNF-2027-06-13": {
    "preco": null,
@@ -26866,12 +26714,8 @@
    "quando": "2026-12-14T01:52:02.405385+00:00"
   },
   "SCL-CNF-2027-06-17": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1180.0,
-   "quando": "2026-12-04T18:50:30.360876+00:00",
-   "saida": "00:10"
+   "preco": null,
+   "quando": "2026-12-15T07:15:22.502533+00:00"
   },
   "SCL-CNF-2027-06-18": {
    "cia": "LATAM",
@@ -26894,8 +26738,12 @@
    "quando": "2026-12-07T23:28:49.456365+00:00"
   },
   "SCL-CNF-2027-06-21": {
-   "preco": null,
-   "quando": "2026-12-05T18:30:07.028135+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 1163.0,
+   "quando": "2026-12-15T07:19:28.753679+00:00",
+   "saida": "23:50"
   },
   "SCL-CNF-2027-06-22": {
    "cia": "LATAM",
@@ -26906,12 +26754,8 @@
    "saida": "08:10"
   },
   "SCL-CNF-2027-06-23": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:30:23.408324+00:00",
-   "saida": "23:50"
+   "preco": null,
+   "quando": "2026-12-15T07:19:40.658455+00:00"
   },
   "SCL-CNF-2027-06-24": {
    "preco": null,
@@ -26921,32 +26765,28 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:30:50.352312+00:00",
+   "preco": 1163.0,
+   "quando": "2026-12-15T07:20:05.964975+00:00",
    "saida": "23:50"
   },
   "SCL-CNF-2027-06-26": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:33:02.292144+00:00",
-   "saida": "23:50"
+   "preco": null,
+   "quando": "2026-12-15T07:20:12.441079+00:00"
   },
   "SCL-CNF-2027-06-27": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:33:11.146684+00:00",
+   "preco": 1163.0,
+   "quando": "2026-12-15T07:20:22.579389+00:00",
    "saida": "23:50"
   },
   "SCL-CNF-2027-06-28": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:33:18.572728+00:00",
+   "preco": 1163.0,
+   "quando": "2026-12-15T07:20:27.443161+00:00",
    "saida": "23:50"
   },
   "SCL-CNF-2027-06-29": {
@@ -26962,12 +26802,8 @@
    "quando": "2026-12-05T18:33:34.500351+00:00"
   },
   "SCL-CNF-2027-07-01": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:33:48.743384+00:00",
-   "saida": "23:50"
+   "preco": null,
+   "quando": "2026-12-15T07:20:52.339558+00:00"
   },
   "SCL-CNF-2027-07-02": {
    "cia": "LATAM",
@@ -26978,31 +26814,23 @@
    "saida": "15:25"
   },
   "SCL-CNF-2027-07-03": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1179.0,
-   "quando": "2026-12-05T18:34:10.645130+00:00",
-   "saida": "10:30"
+   "preco": null,
+   "quando": "2026-12-15T07:23:09.045181+00:00"
   },
   "SCL-CNF-2027-07-04": {
    "preco": null,
    "quando": "2026-12-05T18:34:21.123419+00:00"
   },
   "SCL-CNF-2027-07-05": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1179.0,
-   "quando": "2026-12-05T18:34:33.937465+00:00",
-   "saida": "17:00"
+   "preco": null,
+   "quando": "2026-12-15T07:25:24.242280+00:00"
   },
   "SCL-CNF-2027-07-06": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1179.0,
-   "quando": "2026-12-05T18:34:44.505868+00:00",
+   "preco": 1280.0,
+   "quando": "2026-12-15T07:25:32.562338+00:00",
    "saida": "08:10"
   },
   "SCL-CNF-2027-07-07": {
@@ -27017,21 +26845,25 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 1206.0,
-   "quando": "2026-12-05T18:35:13.112058+00:00",
+   "preco": 1307.0,
+   "quando": "2026-12-15T07:25:54.287888+00:00",
    "saida": "13:55"
   },
   "SCL-CNF-2027-07-09": {
    "cia": "LATAM",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1456.0,
-   "quando": "2026-12-05T18:35:25.307731+00:00",
-   "saida": "14:55"
+   "paradas": 0,
+   "preco": 1416.0,
+   "quando": "2026-12-15T07:26:04.738089+00:00",
+   "saida": "23:50"
   },
   "SCL-CNF-2027-07-10": {
-   "preco": null,
-   "quando": "2026-12-05T18:35:36.683107+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 1508.0,
+   "quando": "2026-12-15T07:26:14.572080+00:00",
+   "saida": "23:50"
   },
   "SCL-CNF-2027-07-11": {
    "preco": null,
@@ -27040,46 +26872,38 @@
   "SCL-CNF-2027-07-12": {
    "cia": "LATAM",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:36:10.303571+00:00",
-   "saida": "23:50"
+   "paradas": 1,
+   "preco": 1307.0,
+   "quando": "2026-12-15T07:26:40.876914+00:00",
+   "saida": "13:55"
   },
   "SCL-CNF-2027-07-13": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1206.0,
-   "quando": "2026-12-05T18:36:24.155279+00:00",
-   "saida": "13:55"
+   "preco": null,
+   "quando": "2026-12-15T07:26:53.603673+00:00"
   },
   "SCL-CNF-2027-07-14": {
    "cia": "LATAM",
    "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1179.0,
-   "quando": "2026-12-05T18:36:37.219157+00:00",
-   "saida": "14:55"
+   "paradas": 0,
+   "preco": 1416.0,
+   "quando": "2026-12-15T07:27:06.644017+00:00",
+   "saida": "23:50"
   },
   "SCL-CNF-2027-07-15": {
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1143.0,
-   "quando": "2026-12-05T18:36:51.887785+00:00",
+   "preco": 1163.0,
+   "quando": "2026-12-15T07:27:20.530566+00:00",
    "saida": "23:50"
   },
   "SCL-CNF-2027-07-16": {
    "preco": null,
-   "quando": "2026-12-05T18:37:00.592570+00:00"
+   "quando": "2026-12-15T07:27:30.243660+00:00"
   },
   "SCL-CNF-2027-07-17": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1456.0,
-   "quando": "2026-12-05T18:37:14.122834+00:00",
-   "saida": "14:55"
+   "preco": null,
+   "quando": "2026-12-15T07:27:40.670569+00:00"
   },
   "SCL-CNF-2027-07-18": {
    "cia": "LATAM",
@@ -27093,8 +26917,8 @@
    "cia": "LATAM",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 1391.0,
-   "quando": "2026-12-05T18:37:44.129103+00:00",
+   "preco": 1606.0,
+   "quando": "2026-12-15T07:28:03.016471+00:00",
    "saida": "23:50"
   },
   "SCL-CNF-2027-07-20": {
@@ -27108,14 +26932,14 @@
   "SCL-CNF-2027-07-21": {
    "cia": "LATAM",
    "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 1391.0,
-   "quando": "2026-12-05T18:38:10.462149+00:00",
-   "saida": "23:50"
+   "paradas": 1,
+   "preco": 1671.0,
+   "quando": "2026-12-15T07:30:26.813294+00:00",
+   "saida": "11:10"
   },
   "SCL-CNF-2027-07-22": {
    "preco": null,
-   "quando": "2026-12-05T18:38:27.327756+00:00"
+   "quando": "2026-12-15T07:30:39.108198+00:00"
   },
   "SCL-CNF-2027-07-23": {
    "preco": null,
@@ -27671,27 +27495,23 @@
   },
   "SDU-CNF-2027-01-10": {
    "preco": null,
-   "quando": "2026-12-13T01:39:33.157375+00:00"
+   "quando": "2026-12-15T07:11:14.658418+00:00"
   },
   "SDU-CNF-2027-01-11": {
    "preco": null,
-   "quando": "2026-12-13T01:39:47.965181+00:00"
+   "quando": "2026-12-15T07:11:24.532812+00:00"
   },
   "SDU-CNF-2027-01-17": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1033.0,
-   "quando": "2026-12-11T02:57:17.260793+00:00",
-   "saida": "08:30"
+   "preco": null,
+   "quando": "2026-12-15T07:03:23.430066+00:00"
   },
   "SDU-CNF-2027-01-18": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 575.0,
-   "quando": "2026-12-12T02:48:39.610217+00:00",
-   "saida": "09:45"
+   "paradas": 1,
+   "preco": 678.0,
+   "quando": "2026-12-15T07:03:44.538770+00:00",
+   "saida": "15:15"
   },
   "SDU-CNF-2027-01-24": {
    "cia": "Azul",
@@ -27711,15 +27531,15 @@
   },
   "SDU-CNF-2027-01-31": {
    "preco": null,
-   "quando": "2026-12-07T23:40:33.815895+00:00"
+   "quando": "2026-12-15T07:02:19.168890+00:00"
   },
   "SDU-CNF-2027-02-01": {
    "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 434.0,
-   "quando": "2026-12-07T23:41:02.690340+00:00",
-   "saida": "11:45"
+   "preco": 581.0,
+   "quando": "2026-12-15T07:02:47.163886+00:00",
+   "saida": "16:35"
   },
   "SDU-CNF-2027-02-09": {
    "cia": "Azul",
@@ -28122,12 +27942,20 @@
    "quando": "2026-12-14T02:01:44.436988+00:00"
   },
   "SDU-CNF-2027-08-23": {
-   "preco": null,
-   "quando": "2026-12-06T18:39:20.213947+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 481.0,
+   "quando": "2026-12-15T07:17:30.969902+00:00",
+   "saida": "06:00"
   },
   "SDU-CNF-2027-08-29": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:40.697901+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 481.0,
+   "quando": "2026-12-15T07:18:08.195270+00:00",
+   "saida": "10:30"
   },
   "SDU-CNF-2027-08-30": {
    "preco": null,
@@ -28190,12 +28018,12 @@
    "quando": "2026-12-07T23:36:28.959859+00:00"
   },
   "SDU-CNF-2027-10-03": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
-   "preco": 453.0,
-   "quando": "2026-12-05T18:50:52.613593+00:00",
-   "saida": "06:00"
+   "preco": 481.0,
+   "quando": "2026-12-15T07:12:56.168450+00:00",
+   "saida": "19:15"
   },
   "SDU-CNF-2027-10-04": {
    "cia": "LATAM",
@@ -28314,8 +28142,12 @@
    "saida": "05:25"
   },
   "SSA-CNF-2027-01-31": {
-   "preco": null,
-   "quando": "2026-12-07T23:40:46.525126+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 2,
+   "preco": 759.0,
+   "quando": "2026-12-15T07:02:31.839417+00:00",
+   "saida": "23:40"
   },
   "SSA-CNF-2027-02-01": {
    "cia": "Gol",
@@ -28590,12 +28422,12 @@
    "quando": "2026-12-12T03:13:00.084676+00:00"
   },
   "SSA-CNF-2027-06-14": {
-   "cia": "LATAM",
+   "cia": "Gol",
    "moeda_original": "BRL",
    "paradas": 1,
    "preco": 581.0,
-   "quando": "2026-12-05T18:52:22.331724+00:00",
-   "saida": "03:55"
+   "quando": "2026-12-15T07:13:00.729025+00:00",
+   "saida": "18:00"
   },
   "SSA-CNF-2027-06-20": {
    "preco": null,
@@ -28650,12 +28482,8 @@
    "saida": "14:45"
   },
   "SSA-CNF-2027-07-19": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 581.0,
-   "quando": "2026-12-06T18:19:51.902656+00:00",
-   "saida": "14:45"
+   "preco": null,
+   "quando": "2026-12-15T07:15:37.621423+00:00"
   },
   "SSA-CNF-2027-07-25": {
    "preco": null,
@@ -28674,7 +28502,7 @@
    "moeda_original": "BRL",
    "paradas": 2,
    "preco": 480.0,
-   "quando": "2026-12-06T18:20:17.677995+00:00",
+   "quando": "2026-12-15T07:15:46.723757+00:00",
    "saida": "21:10"
   },
   "SSA-CNF-2027-08-02": {
@@ -28730,12 +28558,8 @@
    "saida": "03:55"
   },
   "SSA-CNF-2027-09-07": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 759.0,
-   "quando": "2026-12-07T23:17:35.833212+00:00",
-   "saida": "14:45"
+   "preco": null,
+   "quando": "2026-12-15T07:52:40.598753+00:00"
   },
   "SSA-CNF-2027-09-08": {
    "cia": "Gol",
@@ -28858,8 +28682,12 @@
    "saida": "16:00"
   },
   "VCP-CNF-2027-01-11": {
-   "preco": null,
-   "quando": "2026-12-13T01:39:46.495075+00:00"
+   "cia": "Azul",
+   "moeda_original": "BRL",
+   "paradas": 0,
+   "preco": 668.0,
+   "quando": "2026-12-15T07:11:23.250722+00:00",
+   "saida": "12:40"
   },
   "VCP-CNF-2027-01-17": {
    "cia": "Azul",
@@ -28890,12 +28718,8 @@
    "saida": "10:00"
   },
   "VCP-CNF-2027-01-31": {
-   "cia": "Azul",
-   "moeda_original": "BRL",
-   "paradas": 0,
-   "preco": 378.0,
-   "quando": "2026-12-08T22:00:36.277367+00:00",
-   "saida": "11:30"
+   "preco": null,
+   "quando": "2026-12-15T07:03:07.397366+00:00"
   },
   "VCP-CNF-2027-02-01": {
    "cia": "Azul",
@@ -29189,8 +29013,8 @@
    "cia": "Azul",
    "moeda_original": "BRL",
    "paradas": 0,
-   "preco": 239.0,
-   "quando": "2026-12-06T18:36:15.973645+00:00",
+   "preco": 249.0,
+   "quando": "2026-12-15T07:16:52.198350+00:00",
    "saida": "06:20"
   },
   "VCP-CNF-2027-06-21": {
@@ -29271,7 +29095,7 @@
   },
   "VCP-CNF-2027-08-09": {
    "preco": null,
-   "quando": "2026-12-06T18:36:12.960222+00:00"
+   "quando": "2026-12-15T07:16:49.378309+00:00"
   },
   "VCP-CNF-2027-08-15": {
    "preco": null,
@@ -29290,8 +29114,12 @@
    "quando": "2026-12-07T23:23:10.398831+00:00"
   },
   "VCP-CNF-2027-08-29": {
-   "preco": null,
-   "quando": "2026-12-06T18:40:37.066613+00:00"
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 348.0,
+   "quando": "2026-12-15T07:18:05.898111+00:00",
+   "saida": "18:50"
   },
   "VCP-CNF-2027-08-30": {
    "preco": null,
@@ -29299,7 +29127,7 @@
   },
   "VCP-CNF-2027-09-07": {
    "preco": null,
-   "quando": "2026-12-07T23:17:21.489042+00:00"
+   "quando": "2026-12-15T07:50:30.140250+00:00"
   },
   "VCP-CNF-2027-09-08": {
    "cia": "Gol",
@@ -29418,8 +29246,12 @@
    "quando": "2026-12-14T01:26:01.450037+00:00"
   },
   "VIX-CNF-2027-01-17": {
-   "preco": null,
-   "quando": "2026-12-13T01:36:13.917270+00:00"
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 860.0,
+   "quando": "2026-12-15T07:10:06.888150+00:00",
+   "saida": "07:00"
   },
   "VIX-CNF-2027-01-18": {
    "preco": null,
@@ -29438,16 +29270,16 @@
    "saida": "12:10"
   },
   "VIX-CNF-2027-01-31": {
-   "preco": null,
-   "quando": "2026-12-07T23:40:35.244937+00:00"
-  },
-  "VIX-CNF-2027-02-01": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 2,
-   "preco": 643.0,
-   "quando": "2026-12-10T00:53:18.324114+00:00",
-   "saida": "14:50"
+   "paradas": 1,
+   "preco": 644.0,
+   "quando": "2026-12-15T07:02:21.892373+00:00",
+   "saida": "21:00"
+  },
+  "VIX-CNF-2027-02-01": {
+   "preco": null,
+   "quando": "2026-12-15T07:03:16.447632+00:00"
   },
   "VIX-CNF-2027-02-09": {
    "cia": "LATAM",
@@ -29800,9 +29632,9 @@
   "VIX-CNF-2027-08-02": {
    "cia": "Gol",
    "moeda_original": "BRL",
-   "paradas": 2,
+   "paradas": 1,
    "preco": 413.0,
-   "quando": "2026-12-06T18:20:37.233955+00:00",
+   "quando": "2026-12-15T07:15:50.783427+00:00",
    "saida": "17:30"
   },
   "VIX-CNF-2027-08-08": {
@@ -29850,12 +29682,8 @@
    "quando": "2026-12-06T18:40:42.573864+00:00"
   },
   "VIX-CNF-2027-08-30": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 413.0,
-   "quando": "2026-12-06T18:41:02.364475+00:00",
-   "saida": "05:00"
+   "preco": null,
+   "quando": "2026-12-15T07:18:29.640515+00:00"
   },
   "VIX-CNF-2027-09-07": {
    "preco": null,
