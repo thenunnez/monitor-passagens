@@ -583,16 +583,6 @@
    "tipo": "airline",
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22AEP_AR_AIRPORT%22,%22iata%22:%22AEP%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22AEP%22%7D,%22dateGoSelected%22:%222027-09-17%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CNF_AEP_regional_conversion_core_desktop&gclid=ABtZKS4Jj5TUhfWDynpJq6VTlyX-26cVsLcEP47opvHCUA9Y_RMp2MKmX3fRfUffRGieHwKhwOQLDHjQTTXl4VDSPxXcAREZw03UUyyqa-V0TBU4Hig&gclsrc=gf"
   },
-  "CNF-CGB-2026-12-19": {
-   "cia": "LATAM",
-   "loja": "LATAM",
-   "moeda": "BRL",
-   "preco": 954.0,
-   "quando": "2026-11-30T23:26:16.235285+00:00",
-   "saida": "06:50",
-   "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22CGB_BR_AIRPORT%22,%22iata%22:%22CGB%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CGB%22%7D,%22dateGoSelected%22:%222026-12-19%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CNF_CGB_domestic_conversion_core_desktop&gclid=ABtZKS6YfCxTaxbZKNwJvfqWbwdS7OmQMH5ayHK2jEcNd1patCpjnPrKwoJfh7OQ_7L6AqIBuJVBmrOzTAqjLjkWU_zcnFX4qBXaXc_yEMoJBQgv_as&gclsrc=gf"
-  },
   "CNF-CGB-2026-12-20": {
    "cia": "Gol",
    "loja": "Gol",
@@ -972,16 +962,6 @@
    "saida": "15:05",
    "tipo": "airline",
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=GIG&ida=08-01-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G32075%7C42405BRL&utm_source=google&utm_medium=google-flightsearch&utm_campaign=national&gclid=AAcRjHJ7ChAsl6Rzv8dF8slQ-Yqu8wdjHlQZSovc7PM6bqC5MXM3O1zylIH8jPO01h4bh4FLUouQNAS8j2CI6Gt6CvKm81Cs-ofM-ckhLAq_igTmztE&gclsrc=gf"
-  },
-  "CNF-OPS-2026-12-19": {
-   "cia": "LATAM",
-   "loja": "LATAM",
-   "moeda": "BRL",
-   "preco": 1443.0,
-   "quando": "2026-12-07T23:46:19.207984+00:00",
-   "saida": "06:00",
-   "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22OPS_BR_AIRPORT%22,%22iata%22:%22OPS%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22OPS%22%7D,%22dateGoSelected%22:%222026-12-19%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CNF_OPS_domestic_conversion_core_desktop&gclid=ABtZKS7ut1Hw2eAZVo3nMXYMwP8C8JFO7QKt6v26vtlxqSfgN4PSHQDpSZsWfAaHQYahtlGKO1eFV5CMNGDBOWVfKk-9IvxyPPLoCqtWtekrlQsDXLo&gclsrc=gf"
   },
   "CNF-OPS-2026-12-20": {
    "cia": "LATAM",
@@ -8316,14 +8296,6 @@
   "CNF-BPS-2027-11-05": {
    "preco": null,
    "quando": "2026-12-11T02:54:17.636008+00:00"
-  },
-  "CNF-CGB-2026-12-19": {
-   "cia": "Gol",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 1735.0,
-   "quando": "2026-12-15T07:10:42.149271+00:00",
-   "saida": "06:40"
   },
   "CNF-CGB-2026-12-20": {
    "cia": "Gol",
@@ -16376,14 +16348,6 @@
   "CNF-NVT-2027-11-05": {
    "preco": null,
    "quando": "2026-12-12T02:47:43.939971+00:00"
-  },
-  "CNF-OPS-2026-12-19": {
-   "cia": "LATAM",
-   "moeda_original": "BRL",
-   "paradas": 1,
-   "preco": 2442.0,
-   "quando": "2026-12-16T04:34:18.944214+00:00",
-   "saida": "06:00"
   },
   "CNF-OPS-2026-12-20": {
    "cia": "LATAM",
