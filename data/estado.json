@@ -20073,6 +20073,14 @@
    "quando": "2026-12-11T02:53:56.209973+00:00",
    "saida": "05:55"
   },
+  "CNF-VCP-2027-11-11": {
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 368.0,
+   "quando": "2026-12-22T17:09:52.884907+00:00",
+   "saida": "14:40"
+  },
   "CNF-VIX-2027-01-07": {
    "cia": "Azul",
    "moeda_original": "BRL",
