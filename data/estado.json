@@ -274,24 +274,24 @@
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CGB_BR_AIRPORT%22,%22iata%22:%22CGB%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CGB%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-01-29%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CGB_CNF_domestic_conversion_core_desktop&gclid=AAcRjHJk6vk4P-Gs7Lzrg_ztBsPWp8b5D4xEtPIeskiMl5U0t04nSamKyqVoeKqaX7oCzkPHcdP5pO_LecRP5zNffBI1jNkmErcaWvK_BHHebrK1Fck&gclsrc=gf"
   },
   "CGB-CNF-2027-02-11": {
-   "cia": "Gol",
-   "loja": "Gol",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 647.0,
-   "quando": "2026-12-21T19:32:53.168793+00:00",
-   "saida": "01:50",
+   "preco": 873.0,
+   "quando": "2026-12-28T20:44:04.147112+00:00",
+   "saida": "10:15",
    "tipo": "airline",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGB&para=CNF&ida=11-02-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G31469-G31454-G31622%7C64665BRL"
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22OW%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A1%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22CGB%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22CNF%22%7D%2C%22dateGoSelected%22%3A%222027-02-11T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3Anull%7D"
   },
   "CGB-CNF-2027-02-12": {
-   "cia": "Gol",
-   "loja": "Gol",
+   "cia": "Gol Transportes Aéreos",
+   "loja": "Gol Transportes Aéreos",
    "moeda": "BRL",
-   "preco": 647.0,
-   "quando": "2026-12-21T19:33:01.115062+00:00",
+   "preco": 831.0,
+   "quando": "2026-12-28T20:44:15.000831+00:00",
    "saida": "11:10",
    "tipo": "airline",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGB&para=CNF&ida=12-02-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G31429-G31486%7C64665BRL"
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CGB&para=CNF&ida=12-02-2027&ADT=1&CHD=0&INF=0&vooSelecionado1=G31429-G31486%7C83099BRL"
   },
   "CGB-CNF-2027-02-16": {
    "cia": "LATAM",
@@ -304,11 +304,11 @@
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CGB_BR_AIRPORT%22,%22iata%22:%22CGB%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CGB%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-02-16%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CGB_CNF_domestic_conversion_core_desktop&gclid=AAcRjHLCNrmVknkKUYpxf1qQXrV3xe78fEBnKXXPEGVuvEnldV0lD3M09ZJASXAfEVNOtIkjFIm1MI0ulcqldmc10crc37qZYTly1_-5DViRbFS5adE&gclsrc=gf"
   },
   "CGB-CNF-2027-02-28": {
-   "cia": "LATAM",
-   "loja": "LATAM",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 503.0,
-   "quando": "2026-12-21T19:33:05.326906+00:00",
+   "preco": 465.0,
+   "quando": "2026-12-28T20:44:17.567331+00:00",
    "saida": "04:50",
    "tipo": "airline",
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CGB_BR_AIRPORT%22,%22iata%22:%22CGB%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CGB%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-02-28%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc"
@@ -534,34 +534,34 @@
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22AEP_AR_AIRPORT%22,%22iata%22:%22AEP%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22AEP%22%7D,%22dateGoSelected%22:%222027-04-02%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CNF_AEP_regional_conversion_core_desktop&gclid=AAcRjHLi4is7HYElI5BquVvym9LhzXAbrGlBi720-AyD30h57BVgTRW6pajJXCslmwlAt_Duow7NlLxTa8BC-tTkcMN9rG08Xu_4qn1lmR83mxs3B3w&gclsrc=gf"
   },
   "CNF-AEP-2027-04-07": {
-   "cia": "LATAM",
-   "loja": "LATAM",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 1161.0,
-   "quando": "2026-12-21T19:32:09.402211+00:00",
+   "preco": 1160.0,
+   "quando": "2026-12-28T20:43:03.949144+00:00",
    "saida": "08:00",
    "tipo": "airline",
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22AEP_AR_AIRPORT%22,%22iata%22:%22AEP%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22AEP%22%7D,%22dateGoSelected%22:%222027-04-07%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc"
   },
   "CNF-AEP-2027-04-11": {
-   "cia": "LATAM Airlines",
-   "loja": "LATAM Airlines",
+   "cia": "Multiple airlines",
+   "loja": "Gol Transportes Aéreos",
    "moeda": "BRL",
-   "preco": 1156.0,
-   "quando": "2026-12-21T19:32:18.935592+00:00",
-   "saida": "08:00",
+   "preco": 1126.0,
+   "quando": "2026-12-28T20:43:23.341128+00:00",
+   "saida": "19:15",
    "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22OW%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A1%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22CNF%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22AEP%22%7D%2C%22dateGoSelected%22%3A%222027-04-11T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3Anull%7D"
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=AEP&ida=11-04-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G31487-G33003%7C112578BRL"
   },
   "CNF-AEP-2027-04-12": {
-   "cia": "LATAM",
-   "loja": "LATAM",
+   "cia": "Multiple airlines",
+   "loja": "Gol Transportes Aéreos",
    "moeda": "BRL",
-   "preco": 1161.0,
-   "quando": "2026-12-21T19:32:23.105150+00:00",
-   "saida": "08:00",
+   "preco": 1126.0,
+   "quando": "2026-12-28T20:43:39.569427+00:00",
+   "saida": "10:55",
    "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22AEP_AR_AIRPORT%22,%22iata%22:%22AEP%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22AEP%22%7D,%22dateGoSelected%22:%222027-04-12%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc"
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=AEP&ida=12-04-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G31483-G33003%7C112578BRL"
   },
   "CNF-AEP-2027-05-07": {
    "cia": "LATAM",
@@ -624,14 +624,14 @@
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22CGB_BR_AIRPORT%22,%22iata%22:%22CGB%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CGB%22%7D,%22dateGoSelected%22:%222027-02-04%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_CNF_CGB_domestic_conversion_core_desktop&gclid=AAcRjHLNt1WGgpqHzGN89qiriHkpLKQ7PKvTydainQOJUkVLEEY_Wl4p9FWsTdPLJpjYWmksUEpnpyYKgMx_rrq0cYCGxKqwXY_a6CHKrE9zI-XvZvk&gclsrc=gf"
   },
   "CNF-CGB-2027-02-17": {
-   "cia": "Gol",
-   "loja": "Gol",
+   "cia": "Gol Transportes Aéreos",
+   "loja": "Gol Transportes Aéreos",
    "moeda": "BRL",
-   "preco": 779.0,
-   "quando": "2026-12-21T19:32:57.434635+00:00",
+   "preco": 818.0,
+   "quando": "2026-12-28T20:44:07.722941+00:00",
    "saida": "18:35",
    "tipo": "airline",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=CGB&ida=17-02-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G31767-G31714%7C77805BRL"
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=CGB&ida=17-02-2027&ADT=1&CHD=0&INF=0&vooSelecionado1=G31767-G31714%7C81739BRL"
   },
   "CNF-CGB-2027-02-24": {
    "cia": "Gol",
@@ -644,14 +644,14 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=CGB&ida=24-02-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G31489-G31466%7C52305BRL&utm_source=google&utm_medium=google-flightsearch&utm_campaign=national&gclid=AAcRjHIpIDV8h4bADx7KGnJUs_rJt0JQ8EnmeJs9WU6yOZwd_qOTtUCDG7VIveWHtW0f3ac7cOIHiagvUwLb4zX1802s3xP5Qw3ARLzevBIgf9n6hNc&gclsrc=gf"
   },
   "CNF-CGB-2027-03-08": {
-   "cia": "LATAM",
-   "loja": "LATAM",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 525.0,
-   "quando": "2026-12-21T19:33:09.769014+00:00",
-   "saida": "16:05",
+   "preco": 452.0,
+   "quando": "2026-12-28T20:44:21.407929+00:00",
+   "saida": "13:10",
    "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22destinationSelected%22:%7B%22id%22:%22CGB_BR_AIRPORT%22,%22iata%22:%22CGB%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CGB%22%7D,%22dateGoSelected%22:%222027-03-08%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc"
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22OW%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A1%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22CNF%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22CGB%22%7D%2C%22dateGoSelected%22%3A%222027-03-08T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3Anull%7D"
   },
   "CNF-CGB-2027-03-21": {
    "cia": "Gol",
@@ -1104,34 +1104,34 @@
    "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=SCL&ida=06-05-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G32015-G33025-G33350%7C87070BRL&utm_source=google&utm_medium=google-flightsearch&utm_campaign=national&gclid=AAcRjHKbe5KPoqsZCY6ilLZ2XBzE4PKzxSjGzZ7le95A4iHhPKNW1AsjXQTjfL76lDs1l2HTu5m8ABcD5K0lBiUrw9UVKfL9YUpqS73smDmBmxdbDQo&gclsrc=gf"
   },
   "CNF-SCL-2027-05-15": {
-   "cia": "Gol",
-   "loja": "Gol",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 1010.0,
-   "quando": "2026-12-21T19:32:32.739930+00:00",
-   "saida": "07:45",
+   "preco": 1069.0,
+   "quando": "2026-12-28T20:43:45.264115+00:00",
+   "saida": "04:00",
    "tipo": "airline",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=SCL&ida=15-05-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G32023-G33015-G33056%7C100992BRL"
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22OW%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A1%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22CNF%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22SCL%22%7D%2C%22dateGoSelected%22%3A%222027-05-15T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3Anull%7D"
   },
   "CNF-SCL-2027-05-16": {
-   "cia": "Gol",
-   "loja": "Gol",
+   "cia": "Multiple airlines",
+   "loja": "Gol Transportes Aéreos",
    "moeda": "BRL",
    "preco": 1010.0,
-   "quando": "2026-12-21T19:32:41.636118+00:00",
+   "quando": "2026-12-28T20:43:55.661610+00:00",
    "saida": "05:35",
    "tipo": "airline",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=SCL&ida=16-05-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G32031-G33015-G33056%7C100992BRL"
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=SCL&ida=16-05-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G32031-G33015-G33056%7C100946BRL"
   },
   "CNF-SCL-2027-05-17": {
-   "cia": "Gol",
-   "loja": "Gol",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 1010.0,
-   "quando": "2026-12-21T19:32:47.993013+00:00",
-   "saida": "19:15",
+   "preco": 1064.0,
+   "quando": "2026-12-28T20:44:00.761088+00:00",
+   "saida": "18:20",
    "tipo": "airline",
-   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=CNF&para=SCL&ida=17-05-2027&ADT=1&CHD=0&INF=0&tarifaSelecionada=&vooSelecionado1=G32027-G33023-G33052%7C100992BRL"
+   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22OW%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A1%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22CNF%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22SCL%22%7D%2C%22dateGoSelected%22%3A%222027-05-17T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3Anull%7D"
   },
   "CNF-SCL-2027-06-03": {
    "cia": "Gol",
@@ -1234,14 +1234,14 @@
    "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22EZE_AR_AIRPORT%22,%22iata%22:%22EZE%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22EZE%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-04-15%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_EZE_CNF_regional_conversion_core_desktop&gclid=AAcRjHJipogr529ymWbv2USXvCGF3DG0iGIAoi-pUATBjKxAn1dciR7_EbEwG6_0Aw71cT66yKDp6ufpf8ehVt0A_HVFoxYrA9P-5o7FvlSjyJmsiEA&gclsrc=gf"
   },
   "EZE-CNF-2027-04-17": {
-   "cia": "LATAM Airlines",
-   "loja": "LATAM Airlines",
+   "cia": "Gol Transportes Aéreos",
+   "loja": "Gol Transportes Aéreos",
    "moeda": "BRL",
-   "preco": 1290.0,
-   "quando": "2026-12-21T19:32:13.502089+00:00",
-   "saida": "02:05",
+   "preco": 1230.0,
+   "quando": "2026-12-28T20:43:16.106306+00:00",
+   "saida": "14:45",
    "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22%3A%7B%22value%22%3A%22OW%22%7D%2C%22cabinSelected%22%3A%7B%22value%22%3A%22Economy%22%7D%2C%22passengerSelected%22%3A%7B%22adultQuantity%22%3A1%2C%22infantQuantity%22%3A0%2C%22childrenQuantity%22%3A0%7D%2C%22originSelected%22%3A%7B%22airportIataCode%22%3A%22EZE%22%7D%2C%22destinationSelected%22%3A%7B%22airportIataCode%22%3A%22CNF%22%7D%2C%22dateGoSelected%22%3A%222027-04-17T15%3A00%3A00.000Z%22%2C%22dateReturnSelected%22%3Anull%7D"
+   "url": "https://b2c.voegol.com.br/compra/busca-parceiros?pv=BR&tipo=DF&de=EZE&para=CNF&ida=17-04-2027&ADT=1&CHD=0&INF=0&vooSelecionado1=G37793%7C122923BRL"
   },
   "EZE-CNF-2027-04-22": {
    "cia": "LATAM",
@@ -1434,14 +1434,14 @@
    "url": "https://www.latamairlines.com/cl/es/ofertas-vuelos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22SCL_CL_AIRPORT%22,%22iata%22:%22SCL%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22SCL%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-05-11%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc&utm_medium=metasearch&utm_source=gfs&utm_campaign=br_latam_gfs_metasearch_perf_aon&utm_content=br_latam_perf_gfs_aon_nn_SCL_CNF_regional_conversion_core_desktop&gclid=AAcRjHI6ziJp7Z1WqFkSWxvqWYUYXdXNM1gSDUIOg1gqZPYWm182ogKy5-kZLVDMcoJ2VIcMOGcPMgPh4-nimwdcVTM3pgX4unWNkwhQWeLsyq5SN2Y&gclsrc=gf"
   },
   "SCL-CNF-2027-05-23": {
-   "cia": "LATAM",
-   "loja": "LATAM",
+   "cia": "LATAM Chile",
+   "loja": "LATAM Chile",
    "moeda": "BRL",
-   "preco": 1144.0,
-   "quando": "2026-12-21T19:32:37.104369+00:00",
-   "saida": "00:10",
+   "preco": 1140.0,
+   "quando": "2026-12-28T20:43:50.510320+00:00",
+   "saida": "13:40",
    "tipo": "airline",
-   "url": "https://www.latamairlines.com/br/pt/oferta-voos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22SCL_CL_AIRPORT%22,%22iata%22:%22SCL%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22SCL%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-05-23%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc"
+   "url": "https://www.latamairlines.com/cl/es/ofertas-vuelos?dataFlight=%7B%22tripTypeSelected%22:%7B%22value%22:%22OW%22%7D,%22cabinSelected%22:%7B%22label%22:%22Economy%22,%22value%22:%22Economy%22%7D,%22passengerSelected%22:%7B%22adultQuantity%22:1,%22childrenQuantity%22:0,%22infantQuantity%22:0%7D,%22originSelected%22:%7B%22id%22:%22SCL_CL_AIRPORT%22,%22iata%22:%22SCL%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22SCL%22%7D,%22destinationSelected%22:%7B%22id%22:%22CNF_BR_AIRPORT%22,%22iata%22:%22CNF%22,%22type%22:%22AIRPORT%22,%22airportIataCode%22:%22CNF%22%7D,%22dateGoSelected%22:%222027-05-23%22,%22dateReturnSelected%22:null%7D&sort=PRICE,asc"
   },
   "SCL-CNF-2027-06-12": {
    "cia": "LATAM",
@@ -5296,6 +5296,14 @@
   "CGB-CNF-2027-11-11": {
    "preco": null,
    "quando": "2026-12-27T16:38:03.608798+00:00"
+  },
+  "CGB-CNF-2027-11-12": {
+   "preco": null,
+   "quando": "2026-12-28T20:23:43.589508+00:00"
+  },
+  "CGB-CNF-2027-11-13": {
+   "preco": null,
+   "quando": "2026-12-28T20:23:45.405423+00:00"
   },
   "CGH-CNF-2027-01-10": {
    "cia": "Gol",
@@ -13965,6 +13973,14 @@
    "preco": null,
    "quando": "2026-12-12T02:47:41.977002+00:00"
   },
+  "CNF-FLN-2027-11-11": {
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 327.0,
+   "quando": "2026-12-28T20:17:11.519440+00:00",
+   "saida": "05:25"
+  },
   "CNF-GIG-2027-01-07": {
    "preco": null,
    "quando": "2026-12-14T01:18:58.285905+00:00"
@@ -14568,6 +14584,10 @@
   "CNF-GIG-2027-11-05": {
    "preco": null,
    "quando": "2026-12-12T02:47:38.149012+00:00"
+  },
+  "CNF-GIG-2027-11-11": {
+   "preco": null,
+   "quando": "2026-12-28T20:17:05.229600+00:00"
   },
   "CNF-GRU-2027-01-07": {
    "cia": "Gol",
@@ -15200,6 +15220,10 @@
   "CNF-GRU-2027-11-11": {
    "preco": null,
    "quando": "2026-12-27T16:33:46.345882+00:00"
+  },
+  "CNF-GRU-2027-11-12": {
+   "preco": null,
+   "quando": "2026-12-28T20:17:20.486074+00:00"
   },
   "CNF-IGU-2027-01-07": {
    "preco": null,
@@ -19389,6 +19413,14 @@
    "quando": "2026-12-11T02:54:16.049246+00:00",
    "saida": "05:55"
   },
+  "CNF-SSA-2027-11-11": {
+   "cia": "Gol",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 501.0,
+   "quando": "2026-12-28T20:17:17.206610+00:00",
+   "saida": "10:50"
+  },
   "CNF-VCP-2027-01-07": {
    "cia": "Azul",
    "moeda_original": "BRL",
@@ -21236,6 +21268,14 @@
   "CWB-CNF-2027-11-08": {
    "preco": null,
    "quando": "2026-12-11T02:55:07.485380+00:00"
+  },
+  "CWB-CNF-2027-11-16": {
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 350.0,
+   "quando": "2026-12-28T20:36:33.946502+00:00",
+   "saida": "06:20"
   },
   "EZE-CNF-2027-04-06": {
    "cia": "LATAM",
@@ -24932,6 +24972,14 @@
   "IGU-CNF-2027-11-08": {
    "preco": null,
    "quando": "2026-12-11T02:55:09.569413+00:00"
+  },
+  "IGU-CNF-2027-11-15": {
+   "cia": "LATAM",
+   "moeda_original": "BRL",
+   "paradas": 1,
+   "preco": 847.0,
+   "quando": "2026-12-28T20:28:04.726957+00:00",
+   "saida": "04:15"
   },
   "NVT-CNF-2027-01-10": {
    "preco": null,
@@ -29160,6 +29208,14 @@
   "VCP-CNF-2027-11-08": {
    "preco": null,
    "quando": "2026-12-11T02:54:57.912856+00:00"
+  },
+  "VCP-CNF-2027-11-15": {
+   "preco": null,
+   "quando": "2026-12-28T20:25:53.360782+00:00"
+  },
+  "VCP-CNF-2027-11-16": {
+   "preco": null,
+   "quando": "2026-12-28T20:34:24.186331+00:00"
   },
   "VIX-CNF-2027-01-10": {
    "cia": "Azul",
